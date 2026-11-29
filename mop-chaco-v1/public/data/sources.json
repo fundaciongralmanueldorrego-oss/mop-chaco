@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "AR Labs",
+      "url": "https://arlabs.com.ar/galeria",
+      "method": "Catálogo público: detección de publicaciones; datos abiertos sujetos a revisión."
+    },
+    {
+      "name": "CB Global Data",
+      "url": "https://cbglobaldata.com/es/rankings/",
+      "method": "Catálogo federal: detectar informes para revisar el segmento Chaco."
+    },
+    {
+      "name": "Solmoirago",
+      "url": null,
+      "method": "Búsqueda RSS de noticias; requiere fuente y ficha técnica originales."
+    },
+    {
+      "name": "Consultora del Interior",
+      "url": null,
+      "method": "Búsqueda RSS de noticias; requiere fuente y ficha técnica originales."
+    },
+    {
+      "name": "UNNE / CONICET",
+      "url": "https://repositorio.unne.edu.ar/",
+      "method": "Detección de estudios en medios; revisión del alcance y metodología."
+    },
+    {
+      "name": "Organismos públicos",
+      "url": null,
+      "method": "Búsqueda de encuestas públicas sobre Chaco; no se importan resultados sin revisión."
+    }
+  ]
+}

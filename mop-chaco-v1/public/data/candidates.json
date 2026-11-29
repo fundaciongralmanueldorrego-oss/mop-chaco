@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "ar-oct-2026",
+      "title": "Monitor político y de humor social · octubre 2026",
+      "source": "AR Labs",
+      "date": "2026-10",
+      "url": "https://arlabs.com.ar/galeria",
+      "note": "La galería informa 922 casos en 12 municipios de primera categoría. Revisar informe y discrepancias entre cifras publicadas antes de incorporar resultados."
+    },
+    {
+      "id": "ar-ago-2026",
+      "title": "Humor social y servicios públicos · agosto 2026",
+      "source": "AR Labs",
+      "date": "2026-08-01",
+      "url": "https://github.com/ARLabsARG/ar_labs_open_data",
+      "note": "Repositorio con licencia CC BY 4.0 declarada. Verificar los archivos agregados y metodología; no importar respuestas individuales."
+    },
+    {
+      "id": "cb-nov-2026",
+      "title": "Gobernadores e intendentes a nivel federal · noviembre 2026",
+      "source": "CB Global Data",
+      "date": "2026-11",
+      "url": "https://cbglobaldata.com/noviembre-2026-ranking-de-gobernadores-ranking-federal-de-intendentes-imagen-de-j-milei-a-kicillof-y-p-bullrich-en-cada-provincia/",
+      "note": "Informe federal. Extraer únicamente resultados y ficha técnica de Chaco si están disponibles."
+    },
+    {
+      "id": "unne-habitat-2026",
+      "title": "Investigación sobre vivienda, barrio y ciudad después de la pandemia",
+      "source": "UNNE / CONICET",
+      "date": "2026-09-16",
+      "url": "https://medios.unne.edu.ar/2026/09/16/48971-xrgxrg/",
+      "note": "Estudio preliminar de Gran Resistencia y Gran Corrientes. No utilizar porcentajes conjuntos como cifras de Chaco."
+    },
+    {
+      "id": "interior-entrevista",
+      "title": "Entrevista sobre metodología de Consultora del Interior",
+      "source": "Consultora del Interior",
+      "date": null,
+      "url": "https://www.independencia1069.com.ar/inicio/noticia/30142.html",
+      "note": "Referencia periodística, no ficha de resultados validada."
+    }
+  ]
+}

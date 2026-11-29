@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "unne-caps-resistencia-2021",
+      "title": "Percepción de la atención en un centro de salud de Resistencia",
+      "source": "UNNE / CONICET",
+      "territory": "Resistencia · un CAPS",
+      "period": "Agosto a octubre de 2021",
+      "field_end": null,
+      "sample": 130,
+      "population": "Pacientes adultos del área programática del centro estudiado",
+      "methodology": "Estudio descriptivo transversal, muestreo consecutivo y cuestionario propio",
+      "limitations": "Estudio local e histórico; no representa a toda Resistencia ni a Chaco. Los porcentajes corresponden a la muestra estudiada.",
+      "topics": [
+        "Salud",
+        "Servicios públicos"
+      ],
+      "summary": "El trabajo examinó la percepción de pacientes acerca de la atención, el trato, la información y el tiempo de espera durante la pandemia.",
+      "url": "https://repositorio.unne.edu.ar/items/50a97141-9306-4aa1-bb3e-8c6e80463af9",
+      "reviewed_at": "2026-11-29",
+      "metrics": [
+        {
+          "label": "Pacientes que refirieron esperar horas",
+          "value": 72,
+          "unit": "percent"
+        },
+        {
+          "label": "Pacientes satisfechos con el trato",
+          "value": 55,
+          "unit": "percent"
+        }
+      ]
+    }
+  ]
+}

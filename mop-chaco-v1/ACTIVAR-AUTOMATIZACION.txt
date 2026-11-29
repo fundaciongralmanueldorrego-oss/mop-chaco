@@ -1,0 +1,47 @@
+name: Actualizar publicaciones MOP
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 11 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: mop-catalog
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Buscar publicaciones
+        run: python scripts/sync.py
+      - name: Guardar catálogo y estado
+        run: |
+          git config user.name 'mop-sync[bot]'
+          git config user.email 'mop-sync[bot]@users.noreply.github.com'
+          git add public/data/candidates.json public/data/status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualizar catálogo MOP'
+            git push
+          fi
+      - name: Publicar en Cloudflare (si hay hook configurado)
+        env:
+          DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$DEPLOY_HOOK" ]; then
+            curl --fail --silent --show-error -X POST "$DEPLOY_HOOK" >/dev/null
+          fi
+      - name: Verificar estado de conectores
+        run: |
+          python - <<'PY'
+          import json
+          s=json.load(open('public/data/status.json'))
+          print(s['summary'])
+          for x in s['sources']:
+              if x['status']=='error': print('::warning::'+x['source']+': '+x['error'].replace('\n',' '))
+          if all(x['status']=='error' for x in s['sources']): raise SystemExit('No respondió ninguna fuente; se conserva el catálogo anterior.')
+          PY
