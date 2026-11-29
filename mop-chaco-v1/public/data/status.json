@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T10:52:15+00:00",
-  "summary": "15/16 conectores respondieron; 1 con error; 5 nuevas referencias; 36 referencias en catálogo; 1 estudios revisados. Los hallazgos no son resultados validados.",
+  "checked_at": "2026-11-29T11:14:27+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 23 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -11,8 +11,9 @@
     },
     {
       "source": "CB Global Data",
-      "status": "error",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
+      "status": "ok",
+      "detected": 2,
+      "new": 0
     },
     {
       "source": "Solmoirago",
@@ -23,7 +24,7 @@
     {
       "source": "Consultora del Interior",
       "status": "ok",
-      "detected": 2,
+      "detected": 1,
       "new": 0
     },
     {
@@ -45,15 +46,33 @@
       "new": 0
     },
     {
+      "source": "QSocialNow",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "ISEPCi",
+      "status": "ok",
+      "detected": 1,
+      "new": 1
+    },
+    {
       "source": "UNNE / CONICET",
+      "status": "ok",
+      "detected": 2,
+      "new": 2
+    },
+    {
+      "source": "Defensoría del Pueblo",
       "status": "no_candidates",
       "detected": 0,
       "new": 0
     },
     {
       "source": "Organismos públicos",
-      "status": "ok",
-      "detected": 1,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -87,16 +106,99 @@
       "new": 0
     },
     {
-      "source": "Otras consultoras",
-      "status": "ok",
-      "detected": 2,
+      "source": "DataChaco",
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
-      "source": "Demandas y servicios",
+      "source": "Diario TAG",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "EsChaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Chaco Día por Día",
       "status": "ok",
-      "detected": 15,
-      "new": 5
+      "detected": 1,
+      "new": 1
+    },
+    {
+      "source": "Otras consultoras",
+      "status": "ok",
+      "detected": 5,
+      "new": 1
+    },
+    {
+      "source": "Seguridad",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Infraestructura",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Agua y energía",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "Salud",
+      "status": "ok",
+      "detected": 13,
+      "new": 13
+    },
+    {
+      "source": "Educación",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Empleo y economía",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "Vivienda",
+      "status": "ok",
+      "detected": 2,
+      "new": 2
+    },
+    {
+      "source": "Transporte",
+      "status": "ok",
+      "detected": 3,
+      "new": 3
+    },
+    {
+      "source": "INDEC",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
     }
-  ]
+  ],
+  "extraction": [
+    {
+      "url": "https://arlabs.com.ar/presentacion_encuesta_octubre_2026.html",
+      "count": 5
+    },
+    {
+      "url": "https://arlabs.com.ar/informe-chaco-2026.html",
+      "count": 6
+    }
+  ],
+  "excluded": 9
 }

@@ -23,14 +23,530 @@
         {
           "label": "Pacientes que refirieron esperar horas",
           "value": 72,
-          "unit": "percent"
+          "unit": "percent",
+          "topics": [
+            "Salud",
+            "Servicios públicos"
+          ]
         },
         {
           "label": "Pacientes satisfechos con el trato",
           "value": 55,
-          "unit": "percent"
+          "unit": "percent",
+          "topics": [
+            "Salud",
+            "Servicios públicos"
+          ]
+        }
+      ],
+      "evidence_type": "academic",
+      "source_level": "primaria",
+      "year": 2021,
+      "scope": "local",
+      "review_status": "documented"
+    },
+    {
+      "id": "indec-env-chaco-2017",
+      "title": "Gravedad percibida de la inseguridad en Chaco",
+      "source": "INDEC / Ministerio de Seguridad",
+      "territory": "Chaco · localidades urbanas de 5.000 habitantes o más",
+      "period": "2017",
+      "year": 2017,
+      "field_end": null,
+      "sample": null,
+      "population": "Personas de 18 años y más, residentes en viviendas particulares de localidades urbanas de 5.000 habitantes o más",
+      "methodology": "Encuesta Nacional de Victimización; diseño probabilístico de hogares. Cuadro 12, p. 97.",
+      "limitations": "Histórico; no describe la situación actual. No se consigna aquí la muestra provincial. Las categorías no suman exactamente 100%.",
+      "topics": [
+        "Seguridad",
+        "Inseguridad",
+        "Victimización"
+      ],
+      "summary": "Percepción de la gravedad del problema del delito.",
+      "url": "https://biblioteca.indec.gob.ar/bases/minde/env_2017_02_18.pdf#page=97",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "official",
+      "source_level": "primaria",
+      "scope": "provincial",
+      "metrics": [
+        {
+          "label": "Muy grave",
+          "value": 38.9,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
+        },
+        {
+          "label": "Bastante grave",
+          "value": 42.4,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
+        },
+        {
+          "label": "Poco o nada grave",
+          "value": 18.4,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
         }
       ]
+    },
+    {
+      "id": "arlabs-julio-2026",
+      "title": "Problemas prioritarios y servicios públicos — julio 2026",
+      "source": "AR Labs",
+      "territory": "Provincia del Chaco",
+      "period": "22–26 de julio de 2026",
+      "year": 2026,
+      "field_end": null,
+      "sample": 8000,
+      "population": "Residentes de Chaco mayores de 16 años, según la fuente",
+      "methodology": "Recolección digital mixta, formularios y entrevistas conversacionales por IA; cuotas y segmentación territorial.",
+      "limitations": "Datos declarados por la consultora. No se verificó selección probabilística ni representatividad independiente; no usar su margen publicado como garantía. No extrapolar a un municipio.",
+      "topics": [
+        "Seguridad",
+        "Economía",
+        "Empleo",
+        "Energía",
+        "Agua",
+        "Salud",
+        "Educación",
+        "Servicios públicos"
+      ],
+      "summary": "Problema principal declarado y valoración negativa de prestadores provinciales; son preguntas diferentes.",
+      "url": "https://arlabs.com.ar/informe-chaco-2026",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "digital",
+      "source_level": "primaria",
+      "scope": "provincial",
+      "metrics": [
+        {
+          "label": "Problema principal: economía, inflación o salarios",
+          "value": 32,
+          "unit": "percent",
+          "topics": [
+            "economía",
+            "empleo"
+          ]
+        },
+        {
+          "label": "Problema principal: tarifas de energía",
+          "value": 28,
+          "unit": "percent",
+          "topics": [
+            "energía",
+            "servicios públicos"
+          ]
+        },
+        {
+          "label": "Problema principal: salud pública y cobertura",
+          "value": 15,
+          "unit": "percent",
+          "topics": [
+            "salud"
+          ]
+        },
+        {
+          "label": "Problema principal: agua potable",
+          "value": 12,
+          "unit": "percent",
+          "topics": [
+            "agua",
+            "servicios públicos",
+            "infraestructura"
+          ]
+        },
+        {
+          "label": "Problema principal: seguridad ciudadana",
+          "value": 10,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
+        },
+        {
+          "label": "Problema principal: educación o conflicto docente",
+          "value": 3,
+          "unit": "percent",
+          "topics": [
+            "educación"
+          ]
+        },
+        {
+          "label": "Evaluación negativa de SECHEEP",
+          "value": 74,
+          "unit": "percent",
+          "topics": [
+            "energía",
+            "servicios públicos"
+          ]
+        },
+        {
+          "label": "Evaluación negativa de SAMEEP",
+          "value": 68,
+          "unit": "percent",
+          "topics": [
+            "agua",
+            "servicios públicos",
+            "infraestructura"
+          ]
+        },
+        {
+          "label": "Evaluación negativa de INSSSEP",
+          "value": 63,
+          "unit": "percent",
+          "topics": [
+            "salud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arlabs-octubre-2026",
+      "title": "Preocupaciones ciudadanas y servicios — octubre 2026",
+      "source": "AR Labs",
+      "territory": "12 municipios de primera categoría de Chaco",
+      "period": "Campo finalizado el 5 de octubre de 2026",
+      "year": 2026,
+      "field_end": null,
+      "sample": 922,
+      "population": "Residentes urbanos de 16 años y más de las 12 ciudades incluidas, según la fuente",
+      "methodology": "Entrevistas digitales con bots de IA y ponderación territorial declarada.",
+      "limitations": "No representa automáticamente al Chaco rural o a municipios pequeños. Selección probabilística no comprobada; datos declarados por la consultora. No comparar directamente con julio por distinto universo.",
+      "topics": [
+        "Seguridad",
+        "Economía",
+        "Empleo",
+        "Energía",
+        "Agua",
+        "Salud",
+        "Educación",
+        "Servicios públicos"
+      ],
+      "summary": "Prioridades declaradas y valoración de prestadores, en preguntas separadas.",
+      "url": "https://arlabs.com.ar/presentacion_encuesta_octubre_2026",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "digital",
+      "source_level": "primaria",
+      "scope": "multimunicipal",
+      "metrics": [
+        {
+          "label": "Problema prioritario: tarifas de luz y agua",
+          "value": 36,
+          "unit": "percent",
+          "topics": [
+            "agua",
+            "energía",
+            "servicios públicos"
+          ]
+        },
+        {
+          "label": "Problema prioritario: pérdida de salarios e ingresos",
+          "value": 31,
+          "unit": "percent",
+          "topics": [
+            "economía",
+            "empleo"
+          ]
+        },
+        {
+          "label": "Problema prioritario: conflicto docente y escuelas",
+          "value": 15,
+          "unit": "percent",
+          "topics": [
+            "educación"
+          ]
+        },
+        {
+          "label": "Problema prioritario: salud pública e INSSSEP",
+          "value": 11,
+          "unit": "percent",
+          "topics": [
+            "salud"
+          ]
+        },
+        {
+          "label": "Problema prioritario: seguridad y justicia",
+          "value": 7,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
+        },
+        {
+          "label": "Evaluación negativa de SECHEEP",
+          "value": 78,
+          "unit": "percent",
+          "topics": [
+            "energía",
+            "servicios públicos"
+          ]
+        },
+        {
+          "label": "Evaluación negativa de SAMEEP",
+          "value": 72,
+          "unit": "percent",
+          "topics": [
+            "agua",
+            "servicios públicos",
+            "infraestructura"
+          ]
+        },
+        {
+          "label": "Evaluación negativa de INSSSEP",
+          "value": 65,
+          "unit": "percent",
+          "topics": [
+            "salud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qsocial-marzo-2025",
+      "title": "Demandas y preocupaciones provinciales — marzo 2025",
+      "source": "QSocialNow (difusión Diario Norte)",
+      "territory": "Provincia del Chaco",
+      "period": "13–18 de marzo de 2025",
+      "year": 2025,
+      "field_end": null,
+      "sample": 1331,
+      "population": "Participantes del relevamiento en línea informado por el medio",
+      "methodology": "Relevamiento en línea; no se dispone de la ficha técnica primaria completa.",
+      "limitations": "Fuente secundaria. No se acredita aquí muestreo probabilístico ni ponderación; no asumir representatividad. Datos históricos.",
+      "topics": [
+        "Seguridad",
+        "Economía",
+        "Empleo",
+        "Pobreza",
+        "Salud",
+        "Educación",
+        "Servicios públicos",
+        "Agua",
+        "Energía"
+      ],
+      "summary": "Problemas de la provincia y percepción de inseguridad publicados por Diario Norte.",
+      "url": "https://diarionorte.com/295952-senadurias-la-ucr-lidera-sondeos-y-capitanich-y-zimmermann-son-los-candidatos-mas-mencionados",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "secondary",
+      "source_level": "secundaria",
+      "scope": "provincial",
+      "metrics": [
+        {
+          "label": "Problema: inflación",
+          "value": 22.1,
+          "unit": "percent",
+          "topics": [
+            "economía"
+          ]
+        },
+        {
+          "label": "Problema: situación laboral",
+          "value": 21.4,
+          "unit": "percent",
+          "topics": [
+            "empleo",
+            "economía"
+          ]
+        },
+        {
+          "label": "Problema: inseguridad",
+          "value": 13.5,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
+        },
+        {
+          "label": "Problema: pobreza",
+          "value": 12.2,
+          "unit": "percent",
+          "topics": [
+            "pobreza"
+          ]
+        },
+        {
+          "label": "Problema: situación sanitaria",
+          "value": 9.1,
+          "unit": "percent",
+          "topics": [
+            "salud"
+          ]
+        },
+        {
+          "label": "Problema: educación",
+          "value": 2,
+          "unit": "percent",
+          "topics": [
+            "educación"
+          ]
+        },
+        {
+          "label": "Problema: falta de luz y agua",
+          "value": 0.8,
+          "unit": "percent",
+          "topics": [
+            "agua",
+            "energía",
+            "servicios públicos"
+          ]
+        },
+        {
+          "label": "Declara sensación de inseguridad",
+          "value": 57.4,
+          "unit": "percent",
+          "topics": [
+            "seguridad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isepci-amgr-2026",
+      "title": "Condiciones de vida declaradas en 78 barrios del Gran Resistencia",
+      "source": "ISEPCi (difusión Noticias Chaco)",
+      "territory": "Gran Resistencia · 78 barrios",
+      "period": "24 de agosto–9 de octubre de 2026",
+      "year": 2026,
+      "field_end": null,
+      "sample": null,
+      "population": "Hogares participantes de los 78 barrios relevados",
+      "methodology": "Relevamiento territorial de condiciones de vida; la nota no indica número de hogares ni diseño muestral.",
+      "limitations": "Fuente secundaria. Resultados de hogares relevados, no estimaciones representativas del Gran Resistencia ni de toda la provincia. No confundir inseguridad alimentaria con delito.",
+      "topics": [
+        "Empleo",
+        "Pobreza",
+        "Economía",
+        "Alimentación",
+        "Vivienda",
+        "Energía",
+        "Servicios públicos"
+      ],
+      "summary": "Dificultades declaradas para cubrir gastos, situación laboral y acceso a electricidad.",
+      "url": "https://www.noticiaschaco.com/2026/10/22/informe-del-isepci-muestra-datos-preocupantes-de-precariedad-laboral-endeudamiento-e-inseguridad-alimentaria-familiar/",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "secondary",
+      "source_level": "secundaria",
+      "scope": "metropolitan",
+      "metrics": [
+        {
+          "label": "Hogares que llegan con dificultad o no llegan a fin de mes",
+          "value": 83.1,
+          "unit": "percent",
+          "topics": [
+            "economía",
+            "pobreza"
+          ]
+        },
+        {
+          "label": "Hogares sin empleo formal, según el relevamiento",
+          "value": 60.9,
+          "unit": "percent",
+          "topics": [
+            "empleo",
+            "pobreza"
+          ]
+        },
+        {
+          "label": "Hogares con deudas que afectarían compra de alimentos",
+          "value": 50.6,
+          "unit": "percent",
+          "topics": [
+            "alimentación",
+            "pobreza",
+            "economía"
+          ]
+        },
+        {
+          "label": "Electricidad sin medidor formal",
+          "value": 52.3,
+          "unit": "percent",
+          "topics": [
+            "energía",
+            "vivienda",
+            "servicios públicos",
+            "infraestructura"
+          ]
+        },
+        {
+          "label": "Sin conexión eléctrica",
+          "value": 7.4,
+          "unit": "percent",
+          "topics": [
+            "energía",
+            "vivienda",
+            "servicios públicos",
+            "infraestructura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defensoria-transporte-2022",
+      "title": "Satisfacción con el transporte público de pasajeros",
+      "source": "Defensoría del Pueblo del Chaco (difusión Diario Norte)",
+      "territory": "Área Metropolitana del Gran Resistencia",
+      "period": "Abril de 2022 (publicación)",
+      "year": 2022,
+      "field_end": null,
+      "sample": 830,
+      "population": "Usuarios de líneas urbanas e interurbanas encuestados",
+      "methodology": "Muestra descrita como aleatoria por el medio; no se dispone aquí del diseño completo.",
+      "limitations": "Fuente secundaria e histórica. No contiene porcentajes en esta ficha; no inferir frecuencias actuales ni magnitudes.",
+      "topics": [
+        "Transporte",
+        "Movilidad",
+        "Infraestructura",
+        "Servicios públicos"
+      ],
+      "summary": "Usuarios informaron inconvenientes con intervalos de paso, limpieza de vehículos, información y cumplimiento de paradas.",
+      "url": "https://diarionorte.com/216641-los-usuarios-de-colectivo-cuestionan-las-frecuencias-y-la-higiene-de-las-unidades",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "secondary",
+      "source_level": "secundaria",
+      "scope": "metropolitan",
+      "metrics": []
+    },
+    {
+      "id": "cb-chaco-2022",
+      "title": "Problemáticas provinciales relevadas en septiembre de 2022",
+      "source": "CB Consultora (difusión Diario TAG)",
+      "territory": "Provincia del Chaco",
+      "period": "28–30 de septiembre de 2022",
+      "year": 2022,
+      "field_end": null,
+      "sample": 809,
+      "population": "Personas encuestadas en la provincia según el medio",
+      "methodology": "Selección de hasta tres problemas. Ficha primaria no disponible.",
+      "limitations": "La nota informa recuentos y porcentajes que no concuerdan con el tamaño muestral. Por ello no se incorporan cifras; solo temas documentados.",
+      "topics": [
+        "Economía",
+        "Empleo",
+        "Salud",
+        "Seguridad",
+        "Vivienda",
+        "Infraestructura",
+        "Rutas",
+        "Educación"
+      ],
+      "summary": "La publicación menciona inflación, empleo, salud, seguridad, vivienda y estado de rutas entre las preocupaciones consultadas.",
+      "url": "https://www.diariotag.com/145431-segun-una-encuesta-la-inflacion-y-el-desempleo-son-lo-temas-que-mas-afectan-a-los-chaquenos",
+      "reviewed_at": "2026-11-29",
+      "review_status": "documented",
+      "evidence_type": "secondary",
+      "source_level": "secundaria",
+      "scope": "provincial",
+      "metrics": []
     }
   ]
 }

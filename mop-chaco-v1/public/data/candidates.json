@@ -47,7 +47,39 @@
       "title": "Publicación AR Labs · presentacion encuesta octubre 2026.html",
       "url": "https://arlabs.com.ar/presentacion_encuesta_octubre_2026.html",
       "date": null,
-      "note": "Revisar acceso autorizado y ficha técnica. No se extrae contenido restringido."
+      "note": "Revisar acceso autorizado y ficha técnica. No se extrae contenido restringido. Tabla temática extraída automáticamente; no validada.",
+      "preliminary_metrics": [
+        {
+          "label": "Tarifas de Luz y Agua (SECHEEP/SAMEEP)",
+          "value": 36.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Pérdida de Salarios / Ingresos",
+          "value": 31.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Conflicto Docente y Escuelas",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Salud Pública / Crisis INSSSEP",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Seguridad y Justicia",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        }
+      ]
     },
     {
       "id": "619d44c1ef616dcae42bec6f",
@@ -55,7 +87,45 @@
       "title": "Publicación AR Labs · informe chaco 2026.html",
       "url": "https://arlabs.com.ar/informe-chaco-2026.html",
       "date": null,
-      "note": "Revisar acceso autorizado y ficha técnica. No se extrae contenido restringido."
+      "note": "Revisar acceso autorizado y ficha técnica. No se extrae contenido restringido. Tabla temática extraída automáticamente; no validada.",
+      "preliminary_metrics": [
+        {
+          "label": "Economía / Inflación / Salarios",
+          "value": 32.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Tarifas de Energía (SECHEEP)",
+          "value": 28.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Salud Pública y Cobertura (INSSSEP)",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Servicio de Agua Potable (SAMEEP)",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Seguridad Ciudadana",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        },
+        {
+          "label": "Educación / Conflicto Docente",
+          "value": 3.0,
+          "unit": "percent",
+          "status": "extracción preliminar no validada"
+        }
+      ]
     },
     {
       "id": "94c5aef8834d8d338d358496",
@@ -202,46 +272,6 @@
       "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
     },
     {
-      "id": "8b7327f9f054553cd015574a",
-      "source": "Otras consultoras",
-      "title": "¿Coincidís con la encuesta? Roy Nikisch quedó entre los intendentes con peor imagen del país y se abre el debate - Chaco Ahora",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb1lSSGdrcDFSdkdrV0Nna3NMWDMzQXBKUEdfUHFadmQ4YnlEejFzdUpoV3Q3MFRTTTFjN0hTZEtJekM1MWFIR3FNb20tUXZLajVGUG9PdHZRVkN3dnpZWGZZN2VRbWlDMjJQWE5FYmtxekhobzctbnhxc1dkZTVPVjhsUXpBUmlLbjhtV3RETVVVQ3lqQTRHV3p6T25GbjlEWGs2XzJiT1dWLWczbkNrSkhJNXVqZ1haYk5Bd1J3VS1JWmdOOTgzNU5mTWFpUkhYdFRMcUdsZVJ5QWZiaGNDU1hkTWItbkFTR1ZTbVowTQ?oc=5",
-      "date": "2026-06-18",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
-    },
-    {
-      "id": "b8d134618dce6d6c9e6e401f",
-      "source": "Demandas y servicios",
-      "title": "Según una encuesta, el 75% de los argentinos prefiere que la economía se reactive y haya más trabajo aunque la inflación aumente - CHACODIAPORDIA.COM",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU2swNGRxQmZsSVRwYjZraEwtdjBoWmZPaTJTS3hQZElCUE5tcFdnVjBMc1JNdTlhRFRBZTdlVXMxaWV4OXFJNFdQZ3BQNFlHR1RwRzg5NzU0Q01JUk5Tay1aVFlseUZ1cEpHUWNtWXI3eWJJTFItM2gwX2lCb1ZUWGxZTmhReXBuNTNhYkUyTUtLY1Y1alpMMnhnRkpGSlZfTHRadEtBUXRWdkh3aDhzaU01S0poMkZWMFAyZjhZU3BNbzV2U0xral9MekF0RTdNZGJEcE9zaEZTbXVWMjF1ZFU3bjh4R015S2c?oc=5",
-      "date": "2026-11-19",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
-    },
-    {
-      "id": "84791b162cf238c5a60d418d",
-      "source": "Demandas y servicios",
-      "title": "Lanzan una encuesta abierta de interés sobre el chino mandarín - DataChaco",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTg5aEYyeV81czA4eVBIeUF3THdyOFU4OFNUYVNaM2VwSEdkNjl0Z1dkVTg0Zlp4WXV4dHNoMGc4MWFCR1JmbG1iR094eV9OY2ozVUtLQ1h6TGZPR3ZZZktJQXpObUt2Q0FsLWdIOWhqYXFSQnBRZ3hmWXJYRGd0OThpeVQxTWhzOV9CMWgxVC1kRkREdC02VGRDMA?oc=5",
-      "date": "2026-08-12",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
-    },
-    {
-      "id": "0748905c1686eb49a73115d5",
-      "source": "Demandas y servicios",
-      "title": "La soja en el Chaco rinde en promedio 2.244 kg/ha, según Encuesta Agropecuaria - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDZITTE2dHFBNzF5dnJCZGs1VmxITy1EVHpQbG9sbjZrc0JXS3hZeXhmVmNpTjFwV0pHVEVUdUN2Z1c2SVNuLUp6SjhJRWtPbzVEY185b2I1UUlMS0txWUNsc2RtclRIZm1uR0dySjQ0VWpsQ3Q4VXF3QWt4Tm4zQWJpZ29ZWlRFSnpJMHpHemd5TGIwcWxtV29uREpsVkdILUFBWmt1SGtiZWd0dkhQT0NUU2VIV1ZDWEYxRUZ3WDZCQQ?oc=5",
-      "date": "2026-07-28",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
-    },
-    {
-      "id": "62105326ebf50840d61b2114",
-      "source": "Demandas y servicios",
-      "title": "Boquerón reúne el mayor hato ganadero del Chaco, revela Encuesta Agropecuaria - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa0hVcW8wc3VGT2dpVTNEdF81TFY0QmVpSTJuRXVMQ2JDVVdfdTlZalpjYnJVZXQ0SHhZVkFWWTFYU18zSXBfaFlyVVZVb2NXc0pjdmVYa1VucURYVXFLWHpmLXlLLVJma0NXWmRuRy1KaVMyT1RCMEVIY1RqWGlxbVUzemRva2NiYkhVTURzX1ZUVWtlTHB5ZmdIelVSbDFKMFhDSW5IanBHUW1BdW9PLUp1R2RnUmwybWlZaS1tN3A3Q1E?oc=5",
-      "date": "2026-07-27",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
-    },
-    {
       "id": "2452508b7e78813d2afd97d1",
       "source": "Demandas y servicios",
       "title": "Elecciones en Chaco: Capitanich y Zdero se encaminan a definir en un ballottage, según una encuesta - La Nación",
@@ -258,36 +288,211 @@
       "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
     },
     {
-      "id": "5ae892c1650ac583b7d21073",
-      "source": "Demandas y servicios",
-      "title": "Levantan encuesta en más de 2880 hogares de la región chaqueña de Camiri y Kareimba Iyambae para conocer el estado de salud de la población mestiza y guaraní - Pan American Health Organization (PAHO)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelNPbnh3Qmg2SmF3YThNVXRVOFlURzgwT1JyRFJRUDQyb3hmZUJlZU94MHQzZ1JuMG9UUmVNRXliWjgwMk5vSjIxcXk1al9KazE5ajNZUkt0emZCMGZyTUxFN0x6RXZRaUhNbGdBNnc2RW5hTmNhVjcxRFBNVGFXU3hfQzhkMHBJdU9lZGpMbDZoT2ZTaEZyRUZXTnA5eTZQRjZRLUFYaWJyX1Q4bC10bEtTb184YTVKNjhYa3hn?oc=5",
-      "date": "2024-07-01",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
+      "id": "23222bbcad27091c6e9c31ab",
+      "source": "ISEPCi",
+      "title": "Radiografía de Resistencia: 9 de cada 10 familias están debajo de la línea de pobreza, según relevamiento de ISEPCi y Libres del Sur - TN24.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYXlrM2xGUEp2UGJEWTNnejAzTURzQVRLWURpa0ZUenBoUmFiQ3hhS2w5RXQzZVZpRGJybmMwbDlfSm81cVVveXQ4ekNIV2hlZ0JGa3MzZG12cFlvejVnRzh4bUtlVUprSEROOHdwOWdfS3gzazVTemExVjY3aVBRUG5CNGxNdE9pRWNvSW0tNE5aandFdXNVbUpkSjgyc2NnVE1XU1RwS1VJM1FTSkpURFVrRlduWGN5YkRCSUNjUldlRWZkU1NFRjZJY1ZKWFNaR0xFblFVVWxlNmxwUm82eTI3NTA1ajZZS0YyNWRPV1o?oc=5",
+      "date": "2026-10-21",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "TN24.com.ar"
     },
     {
-      "id": "717e62d8ca64c0a5e1614591",
-      "source": "Demandas y servicios",
-      "title": "Encuesta Agropecuaria Chaco 2026 busca conocer a la región para lograr potenciarla - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzNJQ3RtTkdrMVVvbnFxUU9NTi1FVm5lR1lXMGZESFVobUJ0OVhZQjFhenB1Si1TYUFpRG1jNkxHSWRxbGFKZWpsSHIzUGFaVFZuUjNRQ2R2RWFoNGotX09vMklaclUxNkxyWGUwTGFiMWYzZE1kZkFNUUJ3N29aQmFqaERqdTNLWjh0Mzl0aEZRY0hYeFRkZzNYRjRwZ2s1bDBScmxMekRVVWlQN2pTUUlBLVNvQktjdHFyQ0pWWnFFdmxtNzQ1c1hMUQ?oc=5",
-      "date": "2026-03-06",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
+      "id": "723fc987cc8011246309b2cb",
+      "source": "UNNE / CONICET",
+      "title": "Primer estudio de hormigas del Parque Nacional El Impenetrable aportó nuevas especies para Chaco y el país - Medios Unne",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5naWJfZUlEMDRKa0JYMjJyQ094Y2RoRGFNT0VLc3c0S3ZqOXF3UWZBVzdFcmxhT2cyeHdMUlJpZjN3cmxhYlliRVJGR25RSnlGelUyNDVSaWh5a0JaYkRnRg?oc=5",
+      "date": "2026-08-24",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Medios Unne"
     },
     {
-      "id": "b81182795daa028ecc23ad9e",
-      "source": "Demandas y servicios",
-      "title": "Campo bajo la lupa: encuesta agropecuaria medirá la economía de los productores (y por primera vez relevará datos del Chaco) - InfoNegocios Paraguay",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS3YyNjRSVEZJcDhOTWRNaDBCU2pIZ3pKUDVnZzl6QzRiWTMzVjFaYVQwRnhEeVhhcElDY1hHQUJuYlhfQ19HSlBsQ0RvM3Q4N0F5d1RwTXNNOUl5S1Yxclc5SktyamVrWEZLQlFoZ0E0MzR6dXFKUmFRUlN4VzViWk1WVVhZZXJPTURHbF9MSDNkVk05ZlMzRndWbEFSVnR0NWprOUVZWkc3d0JhTkltdkp5OHctUFV6aUZCMXBvb2pNVGNQM3pETUdiLWdpZHRoVF9uN3lhdjBhbE5qb0x3R2thM1ZtWUxLREhaTzNZNNIB8wFBVV95cUxPWTlwSUd5SFZfak5oMkVSOGpHcWJ6TWdnREFhMlhwUkJQeGFkVTdRTlJZMldiN24zaHp1UFFJREJzbi1JSUtldzhYSmlNck1fYnJqLTJYRnpGeHhmRkdqY2F5eHVvWkRhRjlNaFZ4S2FhalN2eTVvMElUaDNRTk90dkFpMXROd25IVmc0SGRLWkxpazVkRGg2TkZjVlViamNxNGN5TldXMC1QQ1VkT2J2QWRVZE9NcTdjTG03VWlNNUVYMUszczhuVXRndjk2VG5xMnJ6NXlfZHRjUnFPLXBGa0xua3VpOFRvMkJTTFJUclN1RU0?oc=5",
-      "date": "2026-03-13",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
+      "id": "9fb37f1f3ee3e9331afce01b",
+      "source": "UNNE / CONICET",
+      "title": "FONTANA: El GOBIERNO PROVINCIAL Y LA UNNE INICIARON RELEVAMIENTO EN EL BARRIO BALASTRO - Gobierno del Chaco",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeTNYOVBxbGt2YUZ6a0M0QmxjaVJETGV1RVNCMlk4RnV6dGstWDNtNnRXTkxhbk5YeVd5cXFEYU9rRDRoWXlHZ3RHWE50aTF0Q3Y0Zjhmbmgxdnk2UUZYTzFIQks0NE9hMG5fVVdqYi01b3puMDRieFFRbktYVVNZRmxpNHpjcmJMWW1CQTBQM0hCeG9qS0xxSVNXTmlTU2lyYjg5SV9CeW8tNzFCTTAtOWktYmpnZm1VbTNkOFJ6YTJrREZpYmNXY3o2NA?oc=5",
+      "date": "2024-08-12",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Gobierno del Chaco"
     },
     {
-      "id": "7fa45917652994d4cc1570c0",
-      "source": "Demandas y servicios",
-      "title": "¿Cómo produce hoy el Chaco? Encuesta del MAG muestra fuerte avance de la soja y el maíz - ABC Color",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc19weXg1OG5hcG16Q0MzOFN4N3M2WGN2RmNaVXYydmJLZkFWV0RMTGgza3lGVnc0ZldmaXctVmZCSmI4MEV6c2F2VGN4RHZUZ3VCaG56eFBuTE1reTZQeWowWWhHWktYemgtUEFfX3NOSk1zYmZjUnZLa2lWc2U1V1Y0YmNkdUtjRFFfUUVqa1Q0cFhMZWdpVkJBbk5wXzZHcmplYzl2OXE2Y0NDYjdmOWxQVUYtMkZ5ZHNUQmRDbXhBX2tCeVMwTA?oc=5",
-      "date": "2026-06-02",
-      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
+      "id": "2426f2c88cc3689e7e9efcb1",
+      "source": "Chaco Día por Día",
+      "title": "Según una encuesta nacional, la imagen positiva de Kicillof supera a la de Milei en más de siete puntos en el Chaco - CHACODIAPORDIA.COM",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGdMek5oei1EMVBvODFkYjNEWHIzSHJxa1B2WVp0c01xQ3VWUC1HMzc1YUpLV1EzQ0dtTWtNaG5RbE95OWJLRGRxcERFLWdHX3o2a0pZQmhOM1dFUFo3SG9PT1dlZzFzdHRMdVFIb1hSRjF3VFQwc2dCblVQcktaR2NVTVJWa0tCLUp1c2lNOGVpMXEwbS1ITXBjUWJORXlHTm1JVURfbjRNb2VPNjlpMUpn?oc=5",
+      "date": "2026-09-26",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "CHACODIAPORDIA.COM"
+    },
+    {
+      "id": "516846f7ca112984386b43cb",
+      "source": "Otras consultoras",
+      "title": "Según una encuesta, la falta de credibilidad de dirigentes opositores debilita cualquier resistencia al gobierno de Milei - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMW9jMU93M3ZxQUE4WlJZUjhkdnBtcjNSaGluNmpXT3lMVHExZmZSLWlOVGVQOEdPaFVRTUZjMy11bTc0OUg4R2hrS0NDd1czbHF4RG5iWmhfWkJXUFVtcm1PSGtfMW5WZldqN3J5ZVhZbnlIUURnd3dWT3Rid1Fzd05vMkNPSUQycC1aYldmbWV1cllkOWRXQUYwZVJCcy15bFlNY0FvNHhKbUhmbVY2TGdWeGZpY08tZ2RqdzZILU1SSHRZS0I1S1AyZTg2R2t1SEpKS1RJS1U0TGg5dk1mTENSb2o1MzRBTkRiZlZUaHlGNzhFNkJ3?oc=5",
+      "date": "2026-10-18",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Perfil"
+    },
+    {
+      "id": "11aaf3b4e233f4cad289a067",
+      "source": "Salud",
+      "title": "Tomar café por la mañana se asocia con una menor resistencia a la insulina, según un estudio - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcE9XTm9TTGtfaWFrUWtBdVBTZ09rWDQ5TExFN191c0tjbERXUzh2WTd3YXB6eUF3N0lscXlYcTJjbzJiQk4yV09RZDN2OWk1eGg0MXBsRjlJanFVRWxKelRvMDl1bFE2YmdKNWN3QzUtZmc2NXVmaGJNaVNjUUp4b2xISzRldldQbjZIYVJoM2FFTm05dzlwU2xhZEVTaFVTM05rLXFweUNITmxwZ1lfbVk1NUtqSGJXMm5aLUtXT2M0V3JtOFlTd3FOWVpEZ3dFMlNWUWhXUUvSAfMBQVVfeXFMT3F5ZHNNS0ZXYnFtQmdnWjZ1dE13SWlBWkZJV3FkeksxU29hY1o4cjhXZzJYaEI4RDNBY3A0TXNDdWZtQ2FLemdLeXRRbGlxNmxMdnRmX0tqMkFnajFsMTFwMVBZTEo4X3V1MGFZbnlEaHdpOEJyYlhpblJkT1ZxcWhpc0JhUEdMVlo1ZDJQSWVNSWpqSnYwYzhnNGQ4ODNyUlVEVENyTjVmUlh0ZWJVcTZBMExUSGFCcDY1ZVVXTV9EZ0xPYWhpSEJoWUxOdXFEZ3dVNjIxejlHY1lHVEVxZUhGdnF3OUNRQ0RxZ2dtZTB3OUNz?oc=5",
+      "date": "2026-10-19",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "7874b54eb98bdb7a0a5acf46",
+      "source": "Salud",
+      "title": "Un cambio en proteína aumenta resistencia a antibióticos, revela estudio del CONICET - Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR0xIZVY5TU1ER0Jua2FrUWdjSEVaZHJENHNWOC1oM2U2cF9SVGRLSzh6WlI2M3BqNmpzSlMydUJDaVlwSlNTMjFBYXlrTmlmZ2dKT1NISEZaZ2lTUmk4V0ZGdEV5V3pfU1ZFXzFBbEp2T1lydTVZRXZsdjVSZ1ZQZWtHSHhFOURhNnRBdUNteEZmQUhNR2xiZFZJN2R4Ny1VaUJFRUNIZFY2RjV5WHhXMjBQdkdJQVo4TmhHUjJINm5FczR4NlZGWE5R0gHPAUFVX3lxTE4zT0dZcE5IeDgtbU9FQzV5MEdDR2FtdDA3d0ZPckU5WmdIV1FyZ2tudTJiMVBaSDNmQ09pMUZRZkdPZnBsbm5Zd3dwVVpFM1JGeElPRkZLRk1GY282bnJIN2U4RmluQUtGSTE1TjljMFhaRmpYU0lpSmwwbmJzNko2UDNBNzRTZ0d1ZmsyMFR6MU1iQS1vanpTaS1MdGdFcWlES2J1MmcyVlRmbW1nRzhRRVFpcENDSzZlV3lkanphSWRWd3hPT3RDR1ZYNlFjRQ?oc=5",
+      "date": "2026-10-13",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Cadena 3 Argentina"
+    },
+    {
+      "id": "6f79f1a46bb0aee486bc08f8",
+      "source": "Salud",
+      "title": "Un estudio explica qué pasa en el hígado cuando aparece la resistencia a la insulina en personas con obesidad - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWGdGOTdUY2ZSNDhISTJjOENJZTlDN0RoNGdUTGx4Vm1pUndHV1dHQ1JuUVFNRzF5SW9ndjBkdlpvdzBTZ0dGRkZRZ3BWZnZ4V3pxeHhMaHhULWRCVWNLVUk5cnMzbUc3TzFldmFfTVktdzYtcWhqVDhXNHNBZHo0WDdNQ2JqYnRhbm9FZE9rTVd5amp5bVhrZ0l0RTJzelRzVUpiUklDc2l0VDNBbFFmTDk0cmQ1dklWcWEtakJ2d09QZjJvTjR1dGw1b1htbjlrdWstakQ1Zkk0dWlWU0dwZU5vOGE5anctMWVDd0plMmPSAYsCQVVfeXFMUFlVWFRBVTh0TGR6WTA2V05JTkphbWhSNDNJM01hOENYUE9mdUJCTDN2QXRBYklfTUVzZWY0Zm4zVkl1aVNwcnpLajIwUUFmODd2eXVTQS1fSV9wdDNSdjk1SHBtX09JaXpiZ0lBQ3piSGhKY0VpaG9PUXNVaHBISV9UUnNPbW51ZkVDUEcwZ1Z3cm5JZUFaSUxpNnN1SUdkVkNCV0Y2eXhhb1JGUHpCUEFLMEhlTlktU3VGLW90a2wwWWFGZmRYVUs3WklaSWpoV01xaUlzMUVYZ2pjbWhRbDJyWjRZdjhFS2xNWnlWMXNjQ1YxaDBBZ3FWTHNIelZYT3E1TTctaUl3Z3Zv?oc=5",
+      "date": "2026-08-18",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "c1f54d09729dd3c46b0fd1e5",
+      "source": "Salud",
+      "title": "El equipo del CNIN realiza un estudio sobre hábitos alimentarios de familias del Chaco Salteño - Argentina.gob.ar",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbW8yRXQxLVE0aGhxbEJ4WWx3VXpINVZwRTNUTUdkbmdpTllIbko4TDhPd1cxSnZMa1otdWNUYnpQRHJid1E0bWhpUHlOSXlYUVVLQ2xCcmlsbjIxSHFtclhqMndnbnFraXhyMWV1RWc0dTVMOWF1TEl2Slp5QUpMbFZ6aHV5by0tcGFtUmhTeU5kaGNmMVN2eHlBdVBnbVZCVFFvUWdlSmFsUnhGYTJ2VDlJLWhWZzVPZW5fNjlnVkx3Zw?oc=5",
+      "date": "2023-07-05",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Argentina.gob.ar"
+    },
+    {
+      "id": "79ab80bd31649582e25d9972",
+      "source": "Salud",
+      "title": "Un estudio global detectó que la resistencia a los antibióticos creció en niños y adolescentes de todo el mundo - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZlpDbjBSWklPa2dGODdEYXJqQnRtOEpYN2RHbElQME1DUF9Vajk4c0JTTTRIR2lJc1ZBSTBfNUNWTGVIZW1KOTNTM1lKOEFxZS1zR0dQeTRTSi1zRVZmU3dFMnRyRWRialBvSzBKTDczZVNOTjVfajhnNkpHUWtxSGppbXRXLW5XTDFIemZCUDVRZEV4ckFQdzBhTGxObk8tOTBHLWVidmV5ckItOW5YQ3RVQnljc182dkFCT20zU2ZUQTEwb19YM2dnZWhQTnRRak9tcHp3Z0lIQk9XSVF1M1JVYVkxaUcySDhpS1NmVkg2YjTSAY4CQVVfeXFMTUJqT1lWVUtXbkJMVGtPamVZMnhpWE5EQ09HQTBKdW9wUWJJMHpXSUxLNTVuNGZsX3JFZTRZUjkzWElFNUlxNGpCTzNmRzNrMVlxNjhGWkQxaElkWWFYT0RZVThJU1BqczNpdV9QZDBZUDJvSVBZZlhyZHNEWktmNTA2NUlDMHJrTEdTSjh2UWs1Q2xVUGRPVHQtS3FLUHVKOGZNeUNLVWFfcHpPek1PSzBBak9NcmVVUmh5X2MxMGhaMW45bWsxS0lhc3JTam0xNTdxaUNfZU1EdHRSdXRndk9lU05MWG1IZlF4QVVITk5ubGF6dDZ0TXNNcmh2UFZjUnNOTTBsS2RNTXNZWGhn?oc=5",
+      "date": "2026-07-23",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "d93a486d554a54df5d9da19b",
+      "source": "Salud",
+      "title": "Un estudio de Mayo Clinic sobre la resistencia al tratamiento del cáncer de mama ofrece nueva esperanza a las pacientes - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNclEwSHNJcW5TZFpvYTdoNVFEVTZzci01SWhUSmxXdGRuZmJuRVdfM1htSkZkR2lLc1RBZUswa3hkSUV0eUhsblBXY3dRNWJPNVYwVU14bXVTeUd1OWZ6czA5eEhnRVJTY0JISllPc3dSMEg1bUJlRnJPaVl3bDRRU0tGTmt0RGVSRHdOaE8xcDU4eW05X3VRR2NUeElQRnBmSl9tcHAwSkZocmxiTzBxT2ZJaFAwRDZkOXBUUUR5Q05CYmZxM1dlREJaV3RxRHExRmd6SU1Ea3hPeVc1cHlwTndvWnAyQjVyZ2t0R2ZWYk9Dc0l6UVl5cUZiMEM1d9IBmAJBVV95cUxOTkpkaWtIVXJFeWJVb05XREtkUHpubUFHOXhqZURmQTM3b3RNdVBYdlUzRVVya2FTVnFTTEFQNF8xUG92MmE4YnVhWmVtbzlEUjl4QUhLemZfVmtMQnA5YWN6Rnl6a044TmkwaG9ORTh2UGJua0tYQjQ5UjVsOVd2RnUyV19PZGh2T1RnZFU5SG9KckFFQWgwNTZxYVQ3M083S21sVUlzQ3p1ay1BUFEyUUJMQkhlX3ozUGhxekZHcWI3Yzd0blZ4bXZNUm51OF9MNF9KNGxyYmdDVW10RmY5S3g3RElJVUhsQnZENUdHM1BSa3hEWU1fd295WC1oa1BaUnRDNW0yUXRPcUQ4UjlHeUd6S0ppQkNi?oc=5",
+      "date": "2026-05-12",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "8776ae2a86dcd84f39bdbe73",
+      "source": "Salud",
+      "title": "Un estudio identifica neuronas claves para la resistencia física tras el ejercicio - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaGhWY2tBd0FxSXZhNVJEQTlFYXJBYUxKNlltZ2hHbVQ2T1lBb2laa1VrQUxUc3B1bXBySlpvcWVicTNmcHFTM0xYUzdmTFppQWs1aUs5NHdXWk1hUjB0Rk9RYlZ6aDdHQWNTT2F4bUp5WkFTZ2U1M183WmlZSFFUdXJxcFVZSzI2ZWJFOXFvSXFSdE5GcHRvZ2VkQWU1NlRjd0pSVmlTUDB0TnpseHVQaEhfQnJGcThOVnRvMEZOZ0lmRE5rbzFYWl9DRlnSAecBQVVfeXFMTmw1dUdBTnEyVlhnU2JIX0owV0J3T09RTmZWb0lrTWwtN3JWNVktNXRaTzJTVGpjVmdNeGc2X05QYnF6NzZQUF9zMUlTQVplUmh5Z20zZzBSUVB0Q0FJMm9oTTZIQXdZZXNNeHpDTUgwanFKdzFucFlpUGtjeEJ4OEg1RlpTZ0JUOHNxQW9EVGVsMEpqMF9rcHpEanFWOEZ4bXdLczVjcGNObnc4a1V1UWktU3hDbHFhSGl5Y1pFSzBMbzlqUHVmVmNEUHVZWWFBNkxSd1kwU1l3YUhJUUFielJ3NXNxSWZZ?oc=5",
+      "date": "2026-02-13",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "39238af0fbb843d7648ab79e",
+      "source": "Salud",
+      "title": "Un estudio desafía la idea de que los lácteos enteros empeoran el peso, el colesterol y la resistencia a la insulina - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUWJZenVmdzgyRmdhM2JCcjFpRUVHRDJoZE9TTWI1TWFqY0RsbV9rVzctT0JvTm9Bakp0bjd6cDZEX05rdDhXZEhLeHF3Q2xWQ2NSNUNIMFlmcUlGR0VPbFRQbDdqNS1JTUlJZV9YbVFtSFRwNnFJeG85YlA0XzdSRWlsbTNXazBUSUYwaDhpUWQwZlgtNllIYmM5ei1HNExkMHdENVVGbmJCSWw2b1I3NEt4aURHMnBseW5ValU3WUdnel9MdGktd3VDWGMzLW9YaEtVUWJ2MEkyWC1pUHNQWVRNbmEzUTFMRWhiVl9faVluUmlYZHpSZ9IBkwJBVV95cUxNQWRvNUFrek0tTDZhX3loM2R4T2JVQWE2RG44b1dqaTJEc1M5MDdXUkhDX2F4VndjLVR3ZVRQUk1jdjdrMUNsLWU0aUFCWk1zM3ZIcmJQdnZEZUtUOTZsV0VDREM1UHozTzVGdzlqVG1hZGh2VzFaalRvbS1WMWpibnhycHdDaktXbnlfVm5FZW1LU3Z6N2hhVTR5eWh1N2s2UExuQk9BMFhoS3ZXbmswMXFCTlZUNHRHY01wTVBMYXJFdUNvaHpBajJmQ21VYXhNSVJ4RnFqZEJrc2piN0Y5Vkd6NlI5dkNMaTRneUxSNFBkNHQ0Q01XNHpEbVAyaXpFN05CeWdxWWQtOF84Sk9KOWZlWQ?oc=5",
+      "date": "2026-08-15",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "efa47c8f327dac5c834691bf",
+      "source": "Salud",
+      "title": "Alerta global por resistencia a los antimicrobianos: un estudio advirtió más de 3 millones de muertes infantiles - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVlRUkV4d0Q2eXVhUVRHNjlIMVBic3VxcEpJamNCd2pPUDdlUXRTMkgycG9VdEdvZklYSVczdlFBc3NUbE0zQ21HaDI5SlFxQVFWSjFFbElodzdZRWJiaC00T0VPTE9HWTNkNm9rQUdjaUFtZHU0TVMyZXBUeV90bEtwZjRKR0JxS2kxRmdmOHRjamZDMjM5WHFJWEpxanlHOHp1T0RWTEl3WWR2dVhVVUVUdmttMnJ3QXdiT01jTHJtbzlvUHI0bVNJVlBzOU5HVml6VEdEdklkOTM0ZDV1d3NuMUxfM0d30gGDAkFVX3lxTE9HQnpRNjJHNUFmWnJGaERoSmcxSldhZm9lU1pxR1huM2hRSDhtSlU0S04tMU5JQmp0ak9FbndPekJVLVFGSFJwVndhNENtazlLb0MwTkVoc29LdV9aWW9xVWtnX2ZfVFVYTXZwalFyZnNXVExaYTRDVmxzZy1oVDg2T3FzbmlybGdzT2E3TDJHeUdhTUJnTGFZeldON3VDOG5CXzJDdGQxdjdTZ01LTV9oOU9EUEZKbWJsaUFpNDF5X1o0eXJRSDRpb0NIRnp1b25mRk1pcU15TC1IeTAtdkI1Y1RrTGVvb1RucE1DSWd1aWZsZlVBVGduazdaazJTa1RYd1E?oc=5",
+      "date": "2025-04-13",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "c226123674901dabe3c5aa46",
+      "source": "Salud",
+      "title": "¿Adiós a la ivermectina? Un estudio realizado en campos ganaderos de Santa Fe, Chaco y Formosa mostró que el 100% de ellos tiene resistencia a ese conocido antiparasitario - Bichos de Campo",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWDJrU2FTekVpTGJ3Q0otSEdaeWNiQkVQOUZzcjRvQXJEU0xyOEMyeUlWSFdxdUZCZDFtVV9GUHNhQ01YYTRZU0F6VklZczdVa2dkLWN3N0FJMklwZURObFJ1TUJhdnhaV2MzdnJNRVFSdmo0Y3VRMVRUZlhLYi0tcmVPNUE2THRDU1V3eFh5eWpiZjJuc0FzRjBCYTBoeTJsSkR0R3ZNWG5xT3Q1MU9ZTlNhSF9QcmJYUllKSjd0WVZwWkh2TE9GRWgyZ0RXX0czd1JLZGFLcVN6WjVteXBqcW4zUm5zNGJKVzkzUkJ6aTF0ZjJpaUdQU2dHeld0OVIyQ0VzM0w0NnJFaUxLaEl5bC1HXy0xNVFFUC05VThJUQ?oc=5",
+      "date": "2025-06-17",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Bichos de Campo"
+    },
+    {
+      "id": "fcb89cfa56dafa50339d95fe",
+      "source": "Salud",
+      "title": "Un estudio revela que el entrenamiento de resistencia mejora la calidad del sueño más que el ejercicio cardiovascular - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdjVwVlMwV1JOb1RVT2RLT2xWR2xjNWpvRmtvLUtBRFdHMTNZYmw2Q0RLUG8yY3d5a2wtY0YtUDZnNVNTSjYwN1FrcURCUklIV3NmLXJJb3RhUFUxZVZNbEVXcUtKU1JPd1RUVld3NGpWQkNYdm9iVGdhZ1J2WGkwSWEyQjZSNU9tLVp5T3c3RmJmcDRzc0FjRzRMaUpSckc2cFFWUFBTNUZxVFJndmF5UFVjQVRKelVlNGJQbUUyTXoxY3pvei1NdDVpYkVqeGFjbTdwYnRjbC0wQjhiZlEyMVhCNlV4TWtSeTZhcHA3anJJYmVuU1Nv0gGSAkFVX3lxTFBJS3RWaVVCbEdhZVJLRVBob29LSTJocExiWjF2cnlsRkZnQ2xNQVNxSXFPT1hMZ2ZCRWNiVVByVElfeFJmaGw1SHZWZWN3QU8yVWVJLWRLNUx6RmdsbFdPeXlWaUEwRjFVMnAzTWdYb0dwWUJUb2JCaXIyTUlpSWNDQ3B0LUVyZ2NLOEhhUDFNbk1WS2hJS1ppTWpCYlkxZGV4SWhTQk1sWFpZeXJHNXNuaDZmUlFQNUVlWG1qTTAzdUJVQVNBZ1FkOU8ta3AtVk9yRldlSU1SMHNtYkliSm9kVTJJa0xSeENsSm0xdS1mNVZ6bm1aZnhXN1liZE1LSmVKQlIxeEV6SWhyRnpWV29tZ2c?oc=5",
+      "date": "2024-07-03",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "27061131c99b7eba83eb43e6",
+      "source": "Salud",
+      "title": "Un estudio reveló el potencial de dos aceites esenciales en la lucha contra la resistencia bacteriana - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeFZOdUZFcGxhR2NwS24xMkY5NnRZMERWY1hQb0xjMUZDYzVaQnVDSFZTZTBHSjVtM1cxUlZRbHl6UzktU1NfZnZDaTZLWFhQekh6Z0E0bDNPNzNiNXg5UU14SzA4bHlvRklkOFVYVm1UV1NubWtqTmJfWldsZmlzQUhhZzBfbTE1RzU1RGR1WGo1RW1GU3dUb2JPV1dvMHp5Y0NvelpCRFMtemUwQVpOd2lYa0pPcHdHWUdwTW11bzlPd2ZsZHZVMEt2Y2hmVlBMLWhrSFZ1aGVTY08wZ2N3T1IwWG9fQdIBgAJBVV95cUxOY1ZUVmdtS0l2dmRVWUNHam5uZkhiNVVNTmFCOEF0bTZkWFVxS2dGZzM0c3JDb0RvcWpoVGtrOUI1WUtURVNRMkgxdXJVRmVSeGdLREtvUjEzSnFWZFQ0a29vSDhibkNKT2RWRGxfb2hWZzlrTmtwcWF3VXdSMmFsM09reUtqRnRGeWh0N0dhRFdNVzVjOUdMUG1jRDIzY01sME12Zm8xWktfaFhtM3Q4WGN0V2cyd2lUcHpoSF9qbUJ0S0Q1RjRRd3QzNEQtNzR1VWlhZEZfNFNiREp5UkxxdUx5YXdheHQ5OXlEajhWR2VtLUctOVhIQWt0b1pVOXho?oc=5",
+      "date": "2026-01-30",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "4eff9a0a010ebd39e7211a54",
+      "source": "Salud",
+      "title": "La leche materna podría reducir el riesgo de resistencia a los antibióticos en los recién nacidos, sugiere un estudio - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMU9qeEk2ejV2Wk8zUjExZjlaTkFwZHQ0aUxULWlHcENhWG1jdGxNUUpoYzU4cTY0c0t0X0JwR256c3g3cE1mZE1XVDlEaTFhT2gteVBBYzJBVmVDQkw2TnFzSnlabVhrb0Y1cHNNZ3psRnVuNDRZYUdEQmJUQ3NPZjM4YUREaUNwaFJRV0kweDJaM3NtZUctVHlpUUJ5UVZ0YjBrbzZ4LW1PQmlMT1MwR2JWazV5bmdFRVFQWEl2QzFsX2VxN3ZTckItaWlMdlRWQmE3UHowdzlPZTZFWDNSSVk3SGxfMU96elpwdjZDTdIBigJBVV95cUxOQmVfX1BwU3o5cUpITWZRTU5lVVViUHl3MzVVaXlYeF9STHFxSGozSmd5Z244Wm04TlJoeFlZY2wzU1Ztc1U4cXVqeTc4TFJTMmFUZVgxZVh6d0hOenprTVpoLVd2U0dxODRoMlp3M2FFbk9ZbVNGWmtDRGlIYTBTYTZIeGdGVUZFSndhQTlmWldfajhSN2VLeFJiX1NqNEZPckZUTU9xdlM5YlZqQ1FwajZDSGRERnc4RC1BakMxcXhqeDN6bXhTZnd0dnhuMXg0X2NXWFM1aFVQb1VsYnRFVkM1bk9HN01yNVpIMHp1OURqbi01RkVKbXhlWlRxNTkyRzZuVjIxZDhBUQ?oc=5",
+      "date": "2026-09-23",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Infobae"
+    },
+    {
+      "id": "d251f8e854d45278958bc22f",
+      "source": "Vivienda",
+      "title": "Estudio analiza la resistencia de la arquitectura en tierra y tacuara - Diario Época Corrientes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkI5TVNPcWlvbFpMMWJSd1gtYlh0MDduUnZHcmtDVldqV2lrYnpDVHZJSUhCYmxMZnBWR19NQWpDNHJSeDd2cGZLQ1l1VW5MSXhWaC1JQ3NFajRrOFp5NjFLamI1dldDUFBobjBfYW16bTRrLTliUUwtRVhxQnBKRjU4MFhPdFE1MlNJcGpuV0RMbi1EczgxR1p1OU54U203R0dNLUxnMEM?oc=5",
+      "date": "2026-08-20",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Diario Época Corrientes"
+    },
+    {
+      "id": "5e07750ddb17bfce9d7dd7d0",
+      "source": "Vivienda",
+      "title": "Un estudio de Inmobiliaria Caraballo certifica que la vivienda en Sevilla está polarizada entre el lujo y la resistencia en los precios - Cadena SER",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdFh6ZFNUYVVMRVBLR2dRX0lqelhDa3NHdVFQa1FEN2JYbHRvOF9WcjctSmphdmU3MFQ0UDJCVUhUVmcwWkJKVzZzdHFMMTRpVU9uYVZabTFjQ3pnYzRJUnExQWxKbW1qNXRDS0R2RWdDZG9wM0dTWTFyem1ZUnFwd2wtYURxMnNYSTQ5Q24yWTZUTGZMSVY5dEhiNXYtdmtVeTh4bi1FRWJxNUJ5REVtckVXNkpJWXN0bkJUT3Nsd3Q3WnBkN3R6UTFrRXUya3ZwOTctbTFBaXNGVjV1Z0RyY3hrYzMzQl9hMUM2SXA3blJaa044OXhfWUlWdUdHQ21ZRzZOQWFsLXdLaGhIZ0FYa3JRN1ZkR1VvTnRJZUpn0gGyAkFVX3lxTE1COXNJbVIyYUxKdXFwaHZJa0V5NmJza0hrM2N0LU5rNHRvYWlqSFlzMTlfWnhER1NnTE96ODVLdjBMTTVUY1lmdWxaOHBsUnh1Y1NzOUlTaE03WEVoaGpUZWR1WllrcGxUZG9nSmhQamF0OElhcGNSZHc1VUJlQW8yVTIzbHlGazdXVkpPcmx6T2dHZmFXalAxeVlwMnlhUGFwWTV0cGJ0STl2ZmhTVlpjMjkyMFV1UEJfZjlqVHZKa3BYTXhnZEpNZUptVTg3VDlXMjV2aXJTc2g3eFFMeWdEZkc2d0paZnpfYUgzVnhSUGtpaVgzbndxdVdiV21rMW43SW9ReWx3MnNpTU1BMVRLTmtrbXlZVUxzNFM5TThwZUE5SGF2cWN1a3U0VEk1ZWh5UQ?oc=5",
+      "date": "2025-09-17",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Cadena SER"
+    },
+    {
+      "id": "bb2485518a8c8547cea4abeb",
+      "source": "Transporte",
+      "title": "Kicillof le saca más de 7 puntos a Milei en imagen positiva en Chaco: los detalles de la encuesta - libertaddigital.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdEQxZFlsZHNGOFF0d3pOak5fbkNwTFBrRUl4cm5LVURUYTk1X1BTQl9WekRRdHJMRFdSN0JDUW1taVpQZHl1Uld6UHJ4dGMxSmJqQlJKb3BTZ0Z1ZGp6ZHhoMEVQTnZjZnZOX2g1ZGFSLXFkRG0xcWNzaU5qVGE5d18zZC1kVF94UU9oeGd4T3VlOHBZdTVfSjN1TWZ3RUhKUlZ0bDluUmpzeEd3YkJ1ajR3UzdHNVp6WFMyYXJIWUlMZHNWNXdNUzVYWkIxRU9oTmtj?oc=5",
+      "date": "2026-09-28",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "libertaddigital.com.ar"
+    },
+    {
+      "id": "818fd964ae4d0401822a1fe7",
+      "source": "Transporte",
+      "title": "Encuesta de Alerta Urbana: Navarro Hermanos lidera las preferencias para el transporte en Resistencia - Alerta Urbana",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHk5YUJhNEUtRnNXSG82UW9FWVhYeHducEtwa0FsOHFCVTlPeFJyalE4dUxkaVk1Zjh4Ukt5LU5uV245M0hLamRaRVQxRGRJNVoxQzFPbDZxT00tYUFqLS1lZWQ5UGFCcnBqdEVjaWZYRmZlY1NyV3FNRnhTanN5R1pJZHlUMjl2dWFTcmVBLVVvWnZVQ3IxWFVKc0xiNkp5eWt0ZXNya1pxdkNvTm0tTnZjRUpELURlbjRrZWY2T3BReW1QNVlUWVhscFZHVDBUeDM3RA?oc=5",
+      "date": "2026-04-23",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Alerta Urbana"
+    },
+    {
+      "id": "59907ac1b47bf3da4bf18bd9",
+      "source": "Transporte",
+      "title": "2022: \"Resistencia\" le ganó a \"apagón\" e \"inflación\" (+ encuesta y línea del tiempo) - Periódico 26",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUhTSTJlUE4wTUFXdmhFaERFQmdiTW9YVmIySnE2N1JIeXZuOVhDcmFVMGl3ck12MnNfeW9NNThjdEYyQmxrM0VQWE44amhXV0lUSzFWbjdfQkdrNm1JUFMxN0JzZFhJcjZFeW40VkZSbUF2bzVYQkMtbHRYc0I1Zy0xbkZ5cks5cVR4M1E1TVlCM1J3Sy1McEpJVFNHU2lJYmpGeVRwa08zSHNNbks3Q01sQ213UUU1MkM4LXA0X1RkSHZtQ0w4a05SZWY?oc=5",
+      "date": "2023-01-02",
+      "note": "Hallazgo periodístico; autoría del estudio, fecha de campo, territorio y metodología por confirmar.",
+      "publisher": "Periódico 26"
     }
   ]
 }
