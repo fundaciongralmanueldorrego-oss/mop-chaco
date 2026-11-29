@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T11:15:15+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-11-29T12:28:04+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 3 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -59,8 +59,8 @@
     },
     {
       "source": "UNNE / CONICET",
-      "status": "ok",
-      "detected": 2,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -126,8 +126,8 @@
     {
       "source": "Chaco Día por Día",
       "status": "ok",
-      "detected": 1,
-      "new": 0
+      "detected": 2,
+      "new": 1
     },
     {
       "source": "Otras consultoras",
@@ -143,14 +143,14 @@
     },
     {
       "source": "Infraestructura",
-      "status": "no_candidates",
-      "detected": 0,
-      "new": 0
+      "status": "ok",
+      "detected": 2,
+      "new": 1
     },
     {
       "source": "Agua y energía",
       "status": "ok",
-      "detected": 1,
+      "detected": 2,
       "new": 0
     },
     {
@@ -180,8 +180,8 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 3,
-      "new": 0
+      "detected": 4,
+      "new": 1
     },
     {
       "source": "INDEC",
