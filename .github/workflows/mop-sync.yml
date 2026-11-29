@@ -1,5 +1,4 @@
 name: Actualizar publicaciones MOP
-
 on:
   workflow_dispatch:
   schedule:
@@ -8,49 +7,112 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/mop-sync.yml'
-
 permissions:
   contents: write
-
 concurrency:
   group: mop-catalog
   cancel-in-progress: false
-
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
-
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Buscar publicaciones de todas las fuentes
+        run: |
+          python - <<'PY'
+          import importlib.util
+          import json
+          import datetime as dt
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
 
-      - name: Buscar publicaciones
-        run: python mop-chaco-v1/scripts/sync.py
+          base = Path('mop-chaco-v1')
+          spec = importlib.util.spec_from_file_location('mop_sync', base / 'scripts/sync.py')
+          m = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(m)
 
-      - name: Guardar resultados
+          # All results are discovery candidates only; the original reviewed studies are not modified.
+          def rss(name, query, url=None):
+              return (name, url, 'Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño.', lambda: m.news(name, query))
+
+          def sources():
+              return [
+                  ('AR Labs', 'https://arlabs.com.ar/galeria', 'Catálogo público de informes; requiere revisión.', m.ar),
+                  ('CB Global Data', 'https://cbglobaldata.com/es/rankings/', 'Catálogo federal; revisar exclusivamente el segmento chaqueño.', m.cb),
+                  rss('Solmoirago', 'Chaco Solmoirago encuesta'),
+                  rss('Consultora del Interior', 'Chaco "Consultora del Interior" encuesta'),
+                  rss('INDICUS', 'Chaco INDICUS encuesta sondeo'),
+                  rss('Consultora Litoral', 'Chaco "Consultora Litoral" encuesta'),
+                  rss('Gargol', 'Chaco Gargol encuesta opinión', 'https://gargol.com.ar/servicios/encuestas-mercado-opinion-publica'),
+                  rss('UNNE / CONICET', 'Chaco (UNNE OR CONICET) encuesta percepción', 'https://repositorio.unne.edu.ar/'),
+                  rss('Organismos públicos', 'Chaco (municipio OR gobierno) encuesta consulta ciudadana', 'https://gobiernoabierto.chaco.gob.ar/participacion-ciudadana/encuestas/'),
+                  rss('Diario Norte', 'site:diarionorte.com Chaco encuesta sondeo', 'https://diarionorte.com/'),
+                  rss('Chaco Ahora', 'site:chacoahora.com Chaco encuesta sondeo', 'https://www.chacoahora.com/'),
+                  rss('La Voz del Chaco', 'site:diariolavozdelchaco.com Chaco encuesta sondeo', 'https://www.diariolavozdelchaco.com/'),
+                  rss('Noticias Chaco', 'site:noticiaschaco.com Chaco encuesta sondeo', 'https://www.noticiaschaco.com/'),
+                  rss('Chaco Prensa', 'site:chacoprensa.com Chaco encuesta sondeo', 'https://chacoprensa.com/'),
+                  rss('Otras consultoras', 'Chaco consultora (encuesta OR sondeo) opinión pública'),
+                  rss('Demandas y servicios', 'Chaco encuesta (servicios OR salud OR educación OR infraestructura OR seguridad OR empleo)'),
+              ]
+
+          def collect(entry):
+              name, url, method, fn = entry
+              try:
+                  items = fn()
+                  return items, {'source':name, 'status':'ok' if items else 'no_candidates', 'detected':len(items), 'new':0}
+              except Exception as exc:
+                  return [], {'source':name, 'status':'error', 'error':str(exc)[:300]}
+
+          def main():
+              studies = m.load('studies')['items']
+              m.validate(studies)
+              previous = m.load('candidates')['items']
+              by_url = {x['url']:x for x in previous}
+              reviewed = {x['url'] for x in studies}
+              entries = sources()
+              with ThreadPoolExecutor(max_workers=4) as pool:
+                  collected = list(pool.map(collect, entries))
+              logs = []
+              for items, log in collected:
+                  for x in items:
+                      if not m.safe_url(x['url']) or x['url'] in by_url or x['url'] in reviewed:
+                          continue
+                      by_url[x['url']] = x
+                      log['new'] += 1
+                  logs.append(log)
+                  print(json.dumps(log, ensure_ascii=False), flush=True)
+              errors = sum(x['status']=='error' for x in logs)
+              new = sum(x.get('new',0) for x in logs)
+              m.save('candidates', {'schema_version':1,'items':list(by_url.values())})
+              m.save('sources', {'schema_version':1,'items':[{'name':name,'url':url,'method':method} for name,url,method,fn in entries]})
+              m.save('status', {'schema_version':1,'checked_at':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
+                  'summary':f'{len(logs)-errors}/{len(logs)} conectores respondieron; {errors} con error; {new} nuevas referencias; {len(by_url)} referencias en catálogo; {len(studies)} estudios revisados. Los hallazgos no son resultados validados.',
+                  'sources':logs})
+
+          if __name__ == '__main__':
+              main()
+          PY
+      - name: Guardar catálogo y estado
         run: |
           git config user.name 'mop-sync[bot]'
           git config user.email 'mop-sync[bot]@users.noreply.github.com'
-          git add mop-chaco-v1/public/data/candidates.json
-          git add mop-chaco-v1/public/data/status.json
+          git add mop-chaco-v1/public/data/candidates.json mop-chaco-v1/public/data/sources.json mop-chaco-v1/public/data/status.json
           if ! git diff --cached --quiet; then
-            git commit -m "Actualizar catálogo MOP"
-            git push
+            git commit -m 'Actualizar catálogo MOP'
+            git push origin HEAD:main
           fi
-
-      - name: Publicar en Cloudflare
+      - name: Publicar en Cloudflare si hay hook configurado
         env:
           DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
         run: |
           if [ -n "$DEPLOY_HOOK" ]; then
             curl --fail --silent --show-error -X POST "$DEPLOY_HOOK" >/dev/null
           fi
-
-      - name: Verificar resultados
+      - name: Resumen y verificación
         run: |
           python - <<'PY'
           import json
@@ -59,7 +121,7 @@ jobs:
           print(s['summary'])
           for x in s['sources']:
               if x['status'] == 'error':
-                  print('::warning::' + x['source'] + ': ' + x['error'].replace('\n', ' '))
+                  print('::warning::' + x['source'] + ': ' + x['error'].replace('\n',' '))
           if not s['sources'] or all(x['status'] == 'error' for x in s['sources']):
-              raise SystemExit('No respondió ninguna fuente.')
+              raise SystemExit('No respondió ninguna fuente. Se conserva el catálogo previo.')
           PY
