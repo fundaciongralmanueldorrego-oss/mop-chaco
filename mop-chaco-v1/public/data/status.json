@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T10:51:29+00:00",
-  "summary": "16/16 conectores respondieron; 0 con error; 10 nuevas referencias; 31 referencias en catálogo; 1 estudios revisados. Los hallazgos no son resultados validados.",
+  "checked_at": "2026-11-29T10:52:15+00:00",
+  "summary": "15/16 conectores respondieron; 1 con error; 5 nuevas referencias; 36 referencias en catálogo; 1 estudios revisados. Los hallazgos no son resultados validados.",
   "sources": [
     {
       "source": "AR Labs",
@@ -11,9 +11,8 @@
     },
     {
       "source": "CB Global Data",
-      "status": "ok",
-      "detected": 13,
-      "new": 0
+      "status": "error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
     },
     {
       "source": "Solmoirago",
@@ -55,7 +54,7 @@
       "source": "Organismos públicos",
       "status": "ok",
       "detected": 1,
-      "new": 1
+      "new": 0
     },
     {
       "source": "Diario Norte",
@@ -90,13 +89,13 @@
     {
       "source": "Otras consultoras",
       "status": "ok",
-      "detected": 6,
-      "new": 4
+      "detected": 2,
+      "new": 0
     },
     {
       "source": "Demandas y servicios",
       "status": "ok",
-      "detected": 10,
+      "detected": 15,
       "new": 5
     }
   ]
