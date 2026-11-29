@@ -4,32 +4,82 @@
     {
       "name": "AR Labs",
       "url": "https://arlabs.com.ar/galeria",
-      "method": "Catálogo público: detección de publicaciones; datos abiertos sujetos a revisión."
+      "method": "Catálogo público de informes; requiere revisión."
     },
     {
       "name": "CB Global Data",
       "url": "https://cbglobaldata.com/es/rankings/",
-      "method": "Catálogo federal: detectar informes para revisar el segmento Chaco."
+      "method": "Catálogo federal; revisar exclusivamente el segmento chaqueño."
     },
     {
       "name": "Solmoirago",
       "url": null,
-      "method": "Búsqueda RSS de noticias; requiere fuente y ficha técnica originales."
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
     },
     {
       "name": "Consultora del Interior",
       "url": null,
-      "method": "Búsqueda RSS de noticias; requiere fuente y ficha técnica originales."
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "INDICUS",
+      "url": null,
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Consultora Litoral",
+      "url": null,
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Gargol",
+      "url": "https://gargol.com.ar/servicios/encuestas-mercado-opinion-publica",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
     },
     {
       "name": "UNNE / CONICET",
       "url": "https://repositorio.unne.edu.ar/",
-      "method": "Detección de estudios en medios; revisión del alcance y metodología."
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
     },
     {
       "name": "Organismos públicos",
+      "url": "https://gobiernoabierto.chaco.gob.ar/participacion-ciudadana/encuestas/",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Diario Norte",
+      "url": "https://diarionorte.com/",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Chaco Ahora",
+      "url": "https://www.chacoahora.com/",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "La Voz del Chaco",
+      "url": "https://www.diariolavozdelchaco.com/",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Noticias Chaco",
+      "url": "https://www.noticiaschaco.com/",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Chaco Prensa",
+      "url": "https://chacoprensa.com/",
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Otras consultoras",
       "url": null,
-      "method": "Búsqueda de encuestas públicas sobre Chaco; no se importan resultados sin revisión."
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
+    },
+    {
+      "name": "Demandas y servicios",
+      "url": null,
+      "method": "Búsqueda RSS de publicaciones; requiere confirmar autoría, ficha técnica y alcance chaqueño."
     }
   ]
 }

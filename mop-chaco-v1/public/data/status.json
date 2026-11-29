@@ -1,31 +1,49 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T10:50:34+00:00",
-  "summary": "6/6 conectores respondieron; 0 con error. Los hallazgos no son resultados validados.",
+  "checked_at": "2026-11-29T10:51:29+00:00",
+  "summary": "16/16 conectores respondieron; 0 con error; 10 nuevas referencias; 31 referencias en catálogo; 1 estudios revisados. Los hallazgos no son resultados validados.",
   "sources": [
     {
       "source": "AR Labs",
       "status": "ok",
       "detected": 2,
-      "new": 2
+      "new": 0
     },
     {
       "source": "CB Global Data",
       "status": "ok",
       "detected": 13,
-      "new": 11
+      "new": 0
     },
     {
       "source": "Solmoirago",
       "status": "ok",
       "detected": 1,
-      "new": 1
+      "new": 0
     },
     {
       "source": "Consultora del Interior",
       "status": "ok",
       "detected": 2,
-      "new": 2
+      "new": 0
+    },
+    {
+      "source": "INDICUS",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Consultora Litoral",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Gargol",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
     },
     {
       "source": "UNNE / CONICET",
@@ -35,9 +53,51 @@
     },
     {
       "source": "Organismos públicos",
+      "status": "ok",
+      "detected": 1,
+      "new": 1
+    },
+    {
+      "source": "Diario Norte",
       "status": "no_candidates",
       "detected": 0,
       "new": 0
+    },
+    {
+      "source": "Chaco Ahora",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "La Voz del Chaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Noticias Chaco",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Chaco Prensa",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Otras consultoras",
+      "status": "ok",
+      "detected": 6,
+      "new": 4
+    },
+    {
+      "source": "Demandas y servicios",
+      "status": "ok",
+      "detected": 10,
+      "new": 5
     }
   ]
 }
