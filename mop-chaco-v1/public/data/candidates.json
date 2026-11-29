@@ -40,6 +40,134 @@
       "date": null,
       "url": "https://www.independencia1069.com.ar/inicio/noticia/30142.html",
       "note": "Referencia periodística, no ficha de resultados validada."
+    },
+    {
+      "id": "f43d69d899305c59787426cc",
+      "source": "AR Labs",
+      "title": "Publicación AR Labs · presentacion encuesta octubre 2026.html",
+      "url": "https://arlabs.com.ar/presentacion_encuesta_octubre_2026.html",
+      "date": null,
+      "note": "Revisar acceso autorizado y ficha técnica. No se extrae contenido restringido."
+    },
+    {
+      "id": "619d44c1ef616dcae42bec6f",
+      "source": "AR Labs",
+      "title": "Publicación AR Labs · informe chaco 2026.html",
+      "url": "https://arlabs.com.ar/informe-chaco-2026.html",
+      "date": null,
+      "note": "Revisar acceso autorizado y ficha técnica. No se extrae contenido restringido."
+    },
+    {
+      "id": "94c5aef8834d8d338d358496",
+      "source": "CB Global Data",
+      "title": "Informe federal · febrero 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/febrero-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "b320ec9ea87ebc1152980395",
+      "source": "CB Global Data",
+      "title": "Informe federal · marzo 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/marzo-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "ea98fbf517669e8c93d83102",
+      "source": "CB Global Data",
+      "title": "Informe federal · abril 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/abril-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "838517c2b65fa59f65188c10",
+      "source": "CB Global Data",
+      "title": "Informe federal · mayo 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/mayo-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "7d6e1f5c4d9ad21d81887ebb",
+      "source": "CB Global Data",
+      "title": "Informe federal · junio 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/junio-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "20ad53674a74e95bff0ebeb9",
+      "source": "CB Global Data",
+      "title": "Informe federal · julio 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/julio-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "921b946b9069cee809d6d1b1",
+      "source": "CB Global Data",
+      "title": "Informe federal · agosto 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/agosto-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "dd255c1046ee6493c730024f",
+      "source": "CB Global Data",
+      "title": "Informe federal · septiembre 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/septiembre-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "ea8fae8cb4d6a0ab1bbba664",
+      "source": "CB Global Data",
+      "title": "Informe federal · octubre 2026 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/octubre-2026-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "60cd21b0335915ae07bec032",
+      "source": "CB Global Data",
+      "title": "Informe federal · noviembre 2025 ranking de gobernadores ranking federal de intendentes 2",
+      "url": "https://cbglobaldata.com/noviembre-2025-ranking-de-gobernadores-ranking-federal-de-intendentes-2/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "75452841fef5e2a306932fd1",
+      "source": "CB Global Data",
+      "title": "Informe federal · diciembre 2025 ranking de gobernadores ranking federal de intendentes",
+      "url": "https://cbglobaldata.com/diciembre-2025-ranking-de-gobernadores-ranking-federal-de-intendentes/",
+      "date": null,
+      "note": "Informe federal: verificar únicamente segmento chaqueño antes de incorporar datos."
+    },
+    {
+      "id": "9ecf74f11fb8aeeb8849a6e4",
+      "source": "Solmoirago",
+      "title": "Una encuesta muestra que Capitanich lidera en Chaco, pero hay paridad con Juntos - La Política Online",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlFra210WnNEYjRTaGw1dkdwRGk3MXlZTERFY3o1MUtQSE5Wb0c4T05kUG5FNncyUDNtQ1JkMnBIQndGOVEtZFlKS2dEWkphcmhXcTRQZVQxWVdKVTFWWnd0UFZ3ZVI0dW50ZVYtLTI3SzV5QmU1SVJTSWxScU81YVZfXzRJNS1pTnAxanpnb3RHOHJFOEhrOWQzSU4wS0t4MzVxb3RBZ1BaYlZrRVRPRFVoWVNCLXBoNGY1bnJjUdIBwgFBVV95cUxOOEI2TjR6YmpNMVhTcXp1cjdacTJxQmhJR3RteW0wTkJWZWVrLUtvU1U0cXJjV3VtUFVJWVo3SWRrMXV0ZEVFTV9pT3p1UUdocmFVZGhiRGJFR1d1TF9XMWlyRDRBT1ZHd0lLMTg2SU1ZWjVVeWU1WDVLM1lXOEUyQ1RxTFZURGctRGVIalBqa0xGbDJ4Z2lKeDltdzBkLXJ5R3ExcllKYkFwS3hyX0tfVjgwTTJYYnZVYjg0OWJCOEtFZw?oc=5",
+      "date": "2023-03-17",
+      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
+    },
+    {
+      "id": "94bb7f9647bec6f02da09052",
+      "source": "Consultora del Interior",
+      "title": "Una encuesta midió a Zdero y Capitanich rumbo al 2027: quién lidera la intención de voto - DataChaco",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkRZTVlKUHNIa29xNWwzY1E3cWRfdlcwenRBTW5iNHR1clJQajZKUDRCWmVuOHlDMG9BeE9HUTNMbDA4NXpqWlFyWnN5eTljYVotbzdqS1BOcUs0Vm1jR0dLMlZXOVpqTUJ6WG5DQ0g3NUhjNzM5Nzd4bW5JRVZLc0NkbnpSajJBSVJMWUlHRERSTkVhTVNnMm15dmZQT3lEOUxtQllfTThxMm1SajFsOTlRakY1WlNubFJtaw?oc=5",
+      "date": "2026-08-12",
+      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
+    },
+    {
+      "id": "31e7af92553dc2bb1d67af72",
+      "source": "Consultora del Interior",
+      "title": "Elecciones en Chaco: ¿Qué dicen las encuestas a pocos días de las elecciones? - El Comercial",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSU5aT2ZyYWRCSnJ3YzR4VkhvM3ZnUUFzUzdqdTVnVnlhUmN3NUFjdGthazVOSnVPQ2c1Vks3d3JiclRndXN2RV95S1pkTTV6NUpKdjZ3eFcya3N6Ukx5RnloLXVkazZHbmF1WFFZaDVCZjM3MG9XVHhCVDR2bE92LUE2dUwzQ2hoaklxX1hDUFBwMmhobWxsazZXTDBNakRUMngxek9DWk9pQUdjTUU5Mg?oc=5",
+      "date": "2025-05-07",
+      "note": "Hallazgo de buscador de noticias; la fecha es de publicación, no de trabajo de campo. Confirmar autoría y ámbito chaqueño."
     }
   ]
 }

@@ -1,6 +1,43 @@
 {
   "schema_version": 1,
-  "checked_at": null,
-  "summary": "Pendiente de primera ejecución",
-  "sources": []
+  "checked_at": "2026-11-29T10:50:34+00:00",
+  "summary": "6/6 conectores respondieron; 0 con error. Los hallazgos no son resultados validados.",
+  "sources": [
+    {
+      "source": "AR Labs",
+      "status": "ok",
+      "detected": 2,
+      "new": 2
+    },
+    {
+      "source": "CB Global Data",
+      "status": "ok",
+      "detected": 13,
+      "new": 11
+    },
+    {
+      "source": "Solmoirago",
+      "status": "ok",
+      "detected": 1,
+      "new": 1
+    },
+    {
+      "source": "Consultora del Interior",
+      "status": "ok",
+      "detected": 2,
+      "new": 2
+    },
+    {
+      "source": "UNNE / CONICET",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
+      "source": "Organismos públicos",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    }
+  ]
 }
