@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T12:28:04+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 3 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-11-30T12:36:11+00:00",
+  "summary": "30/31 conectores respondieron; 1 errores; 17 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -12,8 +12,8 @@
     {
       "source": "CB Global Data",
       "status": "ok",
-      "detected": 2,
-      "new": 0
+      "detected": 25,
+      "new": 11
     },
     {
       "source": "Solmoirago",
@@ -41,9 +41,8 @@
     },
     {
       "source": "Gargol",
-      "status": "no_candidates",
-      "detected": 0,
-      "new": 0
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "QSocialNow",
@@ -59,8 +58,8 @@
     },
     {
       "source": "UNNE / CONICET",
-      "status": "no_candidates",
-      "detected": 0,
+      "status": "ok",
+      "detected": 2,
       "new": 0
     },
     {
@@ -126,13 +125,13 @@
     {
       "source": "Chaco Día por Día",
       "status": "ok",
-      "detected": 2,
-      "new": 1
+      "detected": 1,
+      "new": 0
     },
     {
       "source": "Otras consultoras",
       "status": "ok",
-      "detected": 5,
+      "detected": 4,
       "new": 0
     },
     {
@@ -145,43 +144,43 @@
       "source": "Infraestructura",
       "status": "ok",
       "detected": 2,
-      "new": 1
+      "new": 0
     },
     {
       "source": "Agua y energía",
-      "status": "ok",
-      "detected": 2,
-      "new": 0
-    },
-    {
-      "source": "Salud",
-      "status": "ok",
-      "detected": 13,
-      "new": 0
-    },
-    {
-      "source": "Educación",
-      "status": "no_candidates",
-      "detected": 0,
-      "new": 0
-    },
-    {
-      "source": "Empleo y economía",
       "status": "ok",
       "detected": 1,
       "new": 0
     },
     {
+      "source": "Salud",
+      "status": "ok",
+      "detected": 14,
+      "new": 2
+    },
+    {
+      "source": "Educación",
+      "status": "ok",
+      "detected": 1,
+      "new": 0
+    },
+    {
+      "source": "Empleo y economía",
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
+    },
+    {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 2,
-      "new": 0
+      "detected": 6,
+      "new": 4
     },
     {
       "source": "Transporte",
       "status": "ok",
       "detected": 4,
-      "new": 1
+      "new": 0
     },
     {
       "source": "INDEC",
