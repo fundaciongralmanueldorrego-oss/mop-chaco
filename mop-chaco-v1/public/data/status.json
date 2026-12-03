@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T13:33:40+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 6 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-03T13:39:10+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 3 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -60,7 +60,7 @@
     {
       "source": "UNNE / CONICET",
       "status": "ok",
-      "detected": 3,
+      "detected": 2,
       "new": 0
     },
     {
@@ -132,7 +132,7 @@
     {
       "source": "Otras consultoras",
       "status": "ok",
-      "detected": 5,
+      "detected": 4,
       "new": 0
     },
     {
@@ -156,13 +156,13 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 6,
-      "new": 5
+      "detected": 9,
+      "new": 1
     },
     {
       "source": "Educación",
-      "status": "no_candidates",
-      "detected": 0,
+      "status": "ok",
+      "detected": 1,
       "new": 0
     },
     {
@@ -174,13 +174,13 @@
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 2,
-      "new": 0
+      "detected": 4,
+      "new": 1
     },
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 3,
+      "detected": 4,
       "new": 0
     },
     {
