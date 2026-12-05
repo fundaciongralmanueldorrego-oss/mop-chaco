@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T12:42:20+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-05T12:31:29+00:00",
+  "summary": "30/31 conectores respondieron; 1 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -11,8 +11,8 @@
     },
     {
       "source": "CB Global Data",
-      "status": "ok",
-      "detected": 25,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -71,9 +71,8 @@
     },
     {
       "source": "Organismos públicos",
-      "status": "no_candidates",
-      "detected": 0,
-      "new": 0
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Diario Norte",
@@ -132,7 +131,7 @@
     {
       "source": "Otras consultoras",
       "status": "ok",
-      "detected": 4,
+      "detected": 5,
       "new": 0
     },
     {
@@ -156,7 +155,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 12,
+      "detected": 14,
       "new": 0
     },
     {
@@ -174,13 +173,13 @@
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 1,
+      "detected": 5,
       "new": 0
     },
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 4,
+      "detected": 3,
       "new": 0
     },
     {
