@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T12:31:29+00:00",
-  "summary": "30/31 conectores respondieron; 1 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-06T12:27:26+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 1 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -11,8 +11,8 @@
     },
     {
       "source": "CB Global Data",
-      "status": "no_candidates",
-      "detected": 0,
+      "status": "ok",
+      "detected": 25,
       "new": 0
     },
     {
@@ -71,8 +71,9 @@
     },
     {
       "source": "Organismos públicos",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
     },
     {
       "source": "Diario Norte",
@@ -125,7 +126,7 @@
     {
       "source": "Chaco Día por Día",
       "status": "ok",
-      "detected": 1,
+      "detected": 2,
       "new": 0
     },
     {
@@ -149,13 +150,13 @@
     {
       "source": "Agua y energía",
       "status": "ok",
-      "detected": 3,
+      "detected": 2,
       "new": 0
     },
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 14,
+      "detected": 12,
       "new": 0
     },
     {
@@ -173,13 +174,13 @@
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 5,
-      "new": 0
+      "detected": 6,
+      "new": 1
     },
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 3,
+      "detected": 2,
       "new": 0
     },
     {
