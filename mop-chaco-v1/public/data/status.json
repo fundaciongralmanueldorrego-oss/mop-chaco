@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T12:27:26+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 1 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-07T12:35:06+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -156,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 12,
+      "detected": 14,
       "new": 0
     },
     {
@@ -175,7 +175,7 @@
       "source": "Vivienda",
       "status": "ok",
       "detected": 6,
-      "new": 1
+      "new": 0
     },
     {
       "source": "Transporte",
