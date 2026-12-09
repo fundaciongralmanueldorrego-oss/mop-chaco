@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T12:39:37+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-09T13:02:42+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 2 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -12,8 +12,8 @@
     {
       "source": "CB Global Data",
       "status": "ok",
-      "detected": 25,
-      "new": 0
+      "detected": 26,
+      "new": 1
     },
     {
       "source": "Solmoirago",
@@ -126,7 +126,7 @@
     {
       "source": "Chaco Día por Día",
       "status": "ok",
-      "detected": 1,
+      "detected": 2,
       "new": 0
     },
     {
@@ -162,8 +162,8 @@
     {
       "source": "Educación",
       "status": "ok",
-      "detected": 1,
-      "new": 0
+      "detected": 2,
+      "new": 1
     },
     {
       "source": "Empleo y economía",
@@ -174,7 +174,7 @@
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 5,
+      "detected": 6,
       "new": 0
     },
     {
