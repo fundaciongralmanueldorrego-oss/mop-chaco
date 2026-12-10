@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T13:02:42+00:00",
+  "checked_at": "2026-12-10T13:10:12+00:00",
   "summary": "31/31 conectores respondieron; 0 errores; 2 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
@@ -12,8 +12,8 @@
     {
       "source": "CB Global Data",
       "status": "ok",
-      "detected": 26,
-      "new": 1
+      "detected": 3,
+      "new": 0
     },
     {
       "source": "Solmoirago",
@@ -24,8 +24,8 @@
     {
       "source": "Consultora del Interior",
       "status": "ok",
-      "detected": 1,
-      "new": 0
+      "detected": 2,
+      "new": 1
     },
     {
       "source": "INDICUS",
@@ -126,7 +126,7 @@
     {
       "source": "Chaco Día por Día",
       "status": "ok",
-      "detected": 2,
+      "detected": 1,
       "new": 0
     },
     {
@@ -157,24 +157,24 @@
       "source": "Salud",
       "status": "ok",
       "detected": 14,
-      "new": 0
+      "new": 1
     },
     {
       "source": "Educación",
       "status": "ok",
       "detected": 2,
-      "new": 1
+      "new": 0
     },
     {
       "source": "Empleo y economía",
-      "status": "ok",
-      "detected": 1,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 6,
+      "detected": 5,
       "new": 0
     },
     {
