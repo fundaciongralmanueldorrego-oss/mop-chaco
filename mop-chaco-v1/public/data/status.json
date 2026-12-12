@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T12:59:06+00:00",
+  "checked_at": "2026-12-12T12:33:17+00:00",
   "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
@@ -156,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 14,
+      "detected": 13,
       "new": 0
     },
     {
@@ -174,7 +174,7 @@
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 5,
+      "detected": 4,
       "new": 0
     },
     {
