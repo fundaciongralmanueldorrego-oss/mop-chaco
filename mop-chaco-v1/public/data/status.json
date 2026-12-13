@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T12:33:17+00:00",
+  "checked_at": "2026-12-13T12:38:25+00:00",
   "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
@@ -60,7 +60,7 @@
     {
       "source": "UNNE / CONICET",
       "status": "ok",
-      "detected": 2,
+      "detected": 3,
       "new": 0
     },
     {
@@ -167,8 +167,8 @@
     },
     {
       "source": "Empleo y economía",
-      "status": "no_candidates",
-      "detected": 0,
+      "status": "ok",
+      "detected": 1,
       "new": 0
     },
     {
