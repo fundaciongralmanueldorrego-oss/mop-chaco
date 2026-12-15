@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T13:17:12+00:00",
-  "summary": "30/31 conectores respondieron; 1 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-15T13:02:24+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -12,7 +12,7 @@
     {
       "source": "CB Global Data",
       "status": "ok",
-      "detected": 25,
+      "detected": 26,
       "new": 0
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "UNNE / CONICET",
       "status": "ok",
-      "detected": 2,
+      "detected": 3,
       "new": 0
     },
     {
@@ -119,8 +119,9 @@
     },
     {
       "source": "EsChaco",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "no_candidates",
+      "detected": 0,
+      "new": 0
     },
     {
       "source": "Chaco Día por Día",
@@ -155,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 13,
+      "detected": 15,
       "new": 0
     },
     {
