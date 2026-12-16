@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T13:02:24+00:00",
+  "checked_at": "2026-12-16T12:20:22+00:00",
   "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
@@ -156,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 15,
+      "detected": 14,
       "new": 0
     },
     {
@@ -167,14 +167,14 @@
     },
     {
       "source": "Empleo y economía",
-      "status": "ok",
-      "detected": 1,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
       "source": "Vivienda",
       "status": "ok",
-      "detected": 4,
+      "detected": 5,
       "new": 0
     },
     {
