@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T12:11:22+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 1 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-18T12:12:59+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -24,7 +24,7 @@
     {
       "source": "Consultora del Interior",
       "status": "ok",
-      "detected": 2,
+      "detected": 1,
       "new": 0
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "UNNE / CONICET",
       "status": "ok",
-      "detected": 3,
+      "detected": 2,
       "new": 0
     },
     {
@@ -156,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 14,
+      "detected": 13,
       "new": 0
     },
     {
@@ -169,7 +169,7 @@
       "source": "Empleo y economía",
       "status": "ok",
       "detected": 1,
-      "new": 1
+      "new": 0
     },
     {
       "source": "Vivienda",
@@ -180,7 +180,7 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 2,
+      "detected": 3,
       "new": 0
     },
     {
