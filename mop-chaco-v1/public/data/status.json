@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T12:03:22+00:00",
+  "checked_at": "2026-12-20T12:03:12+00:00",
   "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
@@ -132,7 +132,7 @@
     {
       "source": "Otras consultoras",
       "status": "ok",
-      "detected": 3,
+      "detected": 4,
       "new": 0
     },
     {
@@ -156,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 13,
+      "detected": 11,
       "new": 0
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 4,
+      "detected": 5,
       "new": 0
     },
     {
