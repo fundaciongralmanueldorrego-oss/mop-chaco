@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T12:03:12+00:00",
+  "checked_at": "2026-12-21T20:25:48+00:00",
   "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "source": "CB Global Data",
-      "status": "ok",
-      "detected": 26,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "UNNE / CONICET",
       "status": "ok",
-      "detected": 2,
+      "detected": 1,
       "new": 0
     },
     {
@@ -125,8 +125,8 @@
     },
     {
       "source": "Chaco Día por Día",
-      "status": "ok",
-      "detected": 1,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -144,7 +144,7 @@
     {
       "source": "Infraestructura",
       "status": "ok",
-      "detected": 2,
+      "detected": 1,
       "new": 0
     },
     {
@@ -156,7 +156,7 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 11,
+      "detected": 12,
       "new": 0
     },
     {
@@ -167,8 +167,8 @@
     },
     {
       "source": "Empleo y economía",
-      "status": "ok",
-      "detected": 1,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 5,
+      "detected": 4,
       "new": 0
     },
     {
