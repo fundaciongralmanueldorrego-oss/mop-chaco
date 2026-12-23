@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T18:13:59+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-23T18:10:47+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 1 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -12,7 +12,7 @@
     {
       "source": "CB Global Data",
       "status": "ok",
-      "detected": 26,
+      "detected": 27,
       "new": 0
     },
     {
@@ -150,14 +150,14 @@
     {
       "source": "Agua y energía",
       "status": "ok",
-      "detected": 2,
+      "detected": 3,
       "new": 0
     },
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 13,
-      "new": 0
+      "detected": 14,
+      "new": 1
     },
     {
       "source": "Educación",
@@ -180,7 +180,7 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 5,
+      "detected": 4,
       "new": 0
     },
     {
