@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T18:10:47+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 1 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-24T17:55:17+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -59,8 +59,8 @@
     },
     {
       "source": "UNNE / CONICET",
-      "status": "ok",
-      "detected": 1,
+      "status": "no_candidates",
+      "detected": 0,
       "new": 0
     },
     {
@@ -156,8 +156,8 @@
     {
       "source": "Salud",
       "status": "ok",
-      "detected": 14,
-      "new": 1
+      "detected": 13,
+      "new": 0
     },
     {
       "source": "Educación",
@@ -180,7 +180,7 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 4,
+      "detected": 3,
       "new": 0
     },
     {
