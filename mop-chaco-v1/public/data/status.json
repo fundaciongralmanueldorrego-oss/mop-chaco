@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T21:40:34+00:00",
-  "summary": "31/31 conectores respondieron; 0 errores; 3 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
+  "checked_at": "2026-12-29T19:03:29+00:00",
+  "summary": "31/31 conectores respondieron; 0 errores; 0 nuevas referencias; 8 estudios documentados. Las referencias no son evidencia validada.",
   "sources": [
     {
       "source": "AR Labs",
@@ -132,8 +132,8 @@
     {
       "source": "Otras consultoras",
       "status": "ok",
-      "detected": 6,
-      "new": 3
+      "detected": 5,
+      "new": 0
     },
     {
       "source": "Seguridad",
@@ -150,7 +150,7 @@
     {
       "source": "Agua y energía",
       "status": "ok",
-      "detected": 4,
+      "detected": 3,
       "new": 0
     },
     {
@@ -168,7 +168,7 @@
     {
       "source": "Empleo y economía",
       "status": "ok",
-      "detected": 2,
+      "detected": 1,
       "new": 0
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "Transporte",
       "status": "ok",
-      "detected": 4,
+      "detected": 3,
       "new": 0
     },
     {
